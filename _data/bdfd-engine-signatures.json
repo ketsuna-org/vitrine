@@ -19,6 +19,10 @@
   "min": 2,
   "max": 3
  },
+ "addattachment": {
+  "min": 1,
+  "max": 2
+ },
  "addbutton": {
   "min": 4,
   "max": 7
@@ -105,13 +109,17 @@
  },
  "addfile": {
   "min": 1,
-  "max": 2
+  "max": 3
  },
  "addfileupload": {
   "min": 1,
   "max": 4
  },
  "addframe": {
+  "min": 2,
+  "max": 4
+ },
+ "addimageupload": {
   "min": 2,
   "max": 4
  },
@@ -218,6 +226,10 @@
  "addsectionbutton": {
   "min": 2,
   "max": 6
+ },
+ "addselectdefaultvalue": {
+  "min": 2,
+  "max": 3
  },
  "addselectmenuoption": {
   "min": 4,
@@ -1210,6 +1222,10 @@
  "channelpermissionsof": {
   "min": 3,
   "max": 4
+ },
+ "channelperms": {
+  "min": 1,
+  "max": 3
  },
  "channelpinnedmessages": {
   "min": 0,
@@ -2211,6 +2227,10 @@
   "min": 1,
   "max": 2
  },
+ "emojisfrommessage": {
+  "min": 1,
+  "max": 2
+ },
  "emojiurl": {
   "min": 1,
   "max": 1
@@ -2431,6 +2451,10 @@
   "min": 1,
   "max": 2
  },
+ "filecount": {
+  "min": 0,
+  "max": 1
+ },
  "filedelete": {
   "min": 1,
   "max": 1
@@ -2446,6 +2470,10 @@
  "fileread": {
   "min": 1,
   "max": 2
+ },
+ "filesaveurl": {
+  "min": 2,
+  "max": 3
  },
  "fileupload": {
   "min": 2,
@@ -2490,6 +2518,10 @@
  "findmembers": {
   "min": 2,
   "max": 5
+ },
+ "findnumbers": {
+  "min": 1,
+  "max": 2
  },
  "findrole": {
   "min": 1,
@@ -3051,6 +3083,10 @@
   "min": 0,
   "max": 1
  },
+ "guildbotids": {
+  "min": 0,
+  "max": 2
+ },
  "guildchannelids": {
   "min": 0,
   "max": 2
@@ -3522,6 +3558,10 @@
  "input": {
   "min": 1,
   "max": 1
+ },
+ "inputvalues": {
+  "min": 1,
+  "max": 2
  },
  "inrange": {
   "min": 3,
@@ -5406,6 +5446,10 @@
  "save": {
   "min": 0,
   "max": 1
+ },
+ "saveuploadedimage": {
+  "min": 1,
+  "max": 2
  },
  "scale": {
   "min": 2,
