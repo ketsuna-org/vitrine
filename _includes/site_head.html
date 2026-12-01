@@ -8,12 +8,7 @@
   <meta name="theme-color" content="#0B0B0C">
   <meta name="bc-preview-api" content="{{ site.preview_api | default: 'https://api.bot-creator.fr' }}">
   <!-- Preconnect to critical origins -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <!-- Google Fonts loaded asynchronously to prevent render blocking -->
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" href="{{ '/assets/fonts/Geist-Regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
 
   <script>document.documentElement.classList.add('cs');</script>

@@ -17,6 +17,8 @@ paths:
   terms: "/terms-of-sale.html"
   terms_of_use: "/terms-of-use.html"
   legal: "/legal-notice.html"
+  plugin_terms: "/plugin-terms.html"
+  plugin_support: "/plugin-support.html"
 
 meta:
   site_title: "Bot Creator"

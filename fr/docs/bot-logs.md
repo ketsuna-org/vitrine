@@ -43,7 +43,7 @@ Supprimer un bot supprime son journal. Supprimer votre compte supprime les journ
 
 ## Qui peut le lire
 
-Vous et les membres de l'équipe du bot lisez les lignes utilisateur et, sur demande, les traces. L'équipe Bot Creator peut chercher dans le journal pour vous aider au support. Si une personne demande l'effacement des lignes qui citent son identifiant Discord, écrivez-nous : nous les supprimons par identifiant. Voir la [politique de confidentialité](/privacy-policy.html).
+Vous et les membres de l'équipe du bot lisez les lignes utilisateur et, sur demande, les traces. L'équipe Bot Creator peut chercher dans le journal pour vous aider au support. Si une personne demande l'effacement des lignes qui citent son identifiant Discord, écrivez-nous : nous les supprimons par identifiant. Voir la [politique de confidentialité](/fr/politique-de-confidentialite/).
 
 ## Ce qui change pour les applications installées
 

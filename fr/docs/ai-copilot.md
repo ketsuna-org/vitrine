@@ -120,7 +120,7 @@ Avant chaque requête, le serveur réserve un budget prudent, puis libère la pa
 
 ## Confidentialité
 
-Vos messages et le contexte nécessaire pour répondre (configuration du bot, commandes, résultats d'outils) sont envoyés au fournisseur d'IA utilisé par Bot Creator. Les identifiants comme les jetons Discord, les clés d'API et les URL de webhook, ainsi que les adresses e-mail, sont masqués avant l'envoi, mais les autres données personnelles ne sont pas reconnues automatiquement : ne collez pas de jetons ni de données personnelles de tiers dans une discussion. Quand vous modérez un membre, son identifiant Discord et le motif que vous donnez sont aussi envoyés au fournisseur. Le copilote demande votre consentement avant sa première utilisation. Le détail complet est dans la [politique de confidentialité]({{ '/privacy-policy/' | relative_url }}).
+Vos messages et le contexte nécessaire pour répondre (configuration du bot, commandes, résultats d'outils) sont envoyés au fournisseur d'IA utilisé par Bot Creator. Les identifiants comme les jetons Discord, les clés d'API et les URL de webhook, ainsi que les adresses e-mail, sont masqués avant l'envoi, mais les autres données personnelles ne sont pas reconnues automatiquement : ne collez pas de jetons ni de données personnelles de tiers dans une discussion. Quand vous modérez un membre, son identifiant Discord et le motif que vous donnez sont aussi envoyés au fournisseur. Le copilote demande votre consentement avant sa première utilisation. Le détail complet est dans la [politique de confidentialité]({{ '/fr/politique-de-confidentialite/' | relative_url }}).
 
 ## À savoir
 

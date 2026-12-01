@@ -6,7 +6,7 @@
   var KEY = 'bc_analytics_consent';
   var fr = (document.documentElement.lang || '').toLowerCase().indexOf('fr') === 0;
   var T = fr
-    ? { text: "Nous utilisons Google Analytics pour mesurer l'audience du site (pages vues, provenance, statistiques anonymes). Désactivé tant que vous n'acceptez pas.", no: 'Refuser', yes: 'Accepter', more: 'Confidentialité', href: '/privacy-policy.html' }
+    ? { text: "Nous utilisons Google Analytics pour mesurer l'audience du site (pages vues, provenance, statistiques anonymes). Désactivé tant que vous n'acceptez pas.", no: 'Refuser', yes: 'Accepter', more: 'Confidentialité', href: '/fr/politique-de-confidentialite/' }
     : { text: 'We use Google Analytics to measure the audience of this website (page views, origin, anonymous statistics). It stays off unless you accept.', no: 'Decline', yes: 'Accept', more: 'Privacy', href: '/privacy-policy.html' };
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
