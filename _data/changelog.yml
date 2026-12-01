@@ -890,9 +890,9 @@ entries:
   - id: v3-17
     era: v3
     date: { en: "November 28 to December 1, 2026", fr: "28 novembre au 1er décembre 2026" }
-    versions: "Runner 3.17 · Studio 1.10 · JS runner 0.6.44"
+    versions: "App 3.18.0 · Runner 3.18.0 · Studio 1.11 · JS runner 0.6.45"
     en:
-      title: "3.15 to 3.17: Copilot modes and images, Files, achievements, Steam and 100+ new BibiScript functions"
+      title: "3.15 to 3.18: Copilot modes and images, Files, achievements, Steam and 100+ new BibiScript functions"
       items:
         - "Achievements: 143 achievements for creators, each with its own pixel icon, a celebration card when you earn one, and a Bibi you can tap in the header (ten taps and something happens). A square of white pixels fills from the bottom as you progress, one square per percent. Achievements are saved in your Bot Creator account and follow you on every device; on Steam, 76 of them are also reported to Steam. Available in the app and the Studio."
         - "Steam: Bot Creator Studio on Steam can now pay for AI credit packs in the Steam overlay (the browser stays as a fallback), link your Steam account, start a bot in the Cloud or keep it on your computer, and see your plans on a dedicated Subscriptions page. The Copilot is available in the Steam version too."
@@ -914,7 +914,7 @@ entries:
         - "Runner: each bot can run in its own process, so a bot that misbehaves is stopped alone. Rejected requests (4xx) are no longer replayed, and a bot that is not assigned is stopped. Lavalink: a node that refuses or never finishes its handshake no longer freezes bot start-up."
         - "Fixes: the desktop app no longer invents a ! prefix when importing a cloud bot (it overwrote the real prefix); two simultaneous saves of local data no longer fail; a file that is too big now states its limit instead of saying there is no room; guildCreate only fires when the bot is really added; the Tools tab no longer disappears on a cloud bot at load."
     fr:
-      title: "3.15 à 3.17 : modes du Copilot, images, Fichiers, succès, Steam et plus de 100 nouvelles fonctions BibiScript"
+      title: "3.15 à 3.18 : modes du Copilot, images, Fichiers, succès, Steam et plus de 100 nouvelles fonctions BibiScript"
       items:
         - "Succès : 143 succès pour les créateurs, chacun avec sa propre icône en pixels, une carte de célébration à chaque succès obtenu et un Bibi sur lequel vous pouvez appuyer dans l'en-tête (dix touchers et il se passe quelque chose). Un carré de pixels blancs se remplit par le bas au fil de votre progression, une case par pour cent. Les succès sont enregistrés dans votre compte Bot Creator et vous suivent sur tous vos appareils ; sous Steam, 76 d'entre eux sont aussi reportés sur Steam. Disponible dans l'application et le Studio."
         - "Steam : Bot Creator Studio sur Steam peut désormais payer des packs de crédits IA dans l'overlay Steam (le navigateur reste en repli), lier votre compte Steam, démarrer un bot dans le Cloud ou le garder sur votre ordinateur, et afficher vos formules sur une page Abonnements dédiée. Le Copilot est aussi disponible dans la version Steam."
