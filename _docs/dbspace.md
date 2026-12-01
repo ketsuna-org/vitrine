@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: $dbSpace
+title: "$dbSpace"
 translation_key: docs
 category: "Database"
 function_name: dbSpace
-syntax: $dbSpace[guild|user|bot;(serverID)]
-description: Chooses where `$db*` functions store data for the rest of the run: the server (default), the user or the bot. Not in BibiScript.
+syntax: "$dbSpace[guild|user|bot;(serverID)]"
+description: "Chooses where `$db*` functions store data for the rest of the run: the server (default), the user or the bot. Not in BibiScript."
 ---
 
 # $dbSpace

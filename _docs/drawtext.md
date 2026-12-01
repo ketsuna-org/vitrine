@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: $drawText[]
+title: "$drawText[]"
 translation_key: docs
 category: "Image & Canvas"
 function_name: drawText
-syntax: $drawText[(canvas);type;text;font;style;x;y;(maxWidth)]
-description: "Draws filled text; the font is written like CSS ("bold 24px Arial"), y is the baseline unless $textBaseline says otherwise."
+syntax: "$drawText[(canvas);type;text;font;style;x;y;(maxWidth)]"
+description: "Draws filled text; the font is written like CSS (\"bold 24px Arial\"), y is the baseline unless $textBaseline says otherwise."
 ---
 # $drawText — Draws filled text; the font is written like CSS ("bold 24px Arial"), y is the baseline unless $textBaseline says otherwise.
 

@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: $automationSourceKind
+title: "$automationSourceKind"
 translation_key: docs
 category: "Automations"
 function_name: automationSourceKind
-syntax: $automationSourceKind
-description: Returns the kind of source: rss, youtube, twitch or bluesky of the automation alert being handled.
+syntax: "$automationSourceKind"
+description: "Returns the kind of source: rss, youtube, twitch or bluesky of the automation alert being handled."
 ---
 
 # $automationSourceKind
