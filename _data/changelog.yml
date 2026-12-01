@@ -910,7 +910,7 @@ entries:
         - "Commands: Copy... in a command menu (clickable mention, name, ID, subcommands), and installed modules come first on the desktop Store page."
         - "Character counter in text fields: grey, then orange, then red as you near the limit."
         - "Studio Settings now match the app (grouped home, details, shared components), with a Version line, plus Storage and packs."
-        - "Public status site: uptime history over 90 days, per-region response times, incidents and maintenance with RSS and Atom feeds and Discord webhook subscriptions, in 9 languages."
+        - "Public status site (status.bot-creator.fr): uptime history over 90 days, per-region response times, incidents and maintenance with RSS and Atom feeds and Discord webhook subscriptions, in 9 languages."
         - "Runner: each bot can run in its own process, so a bot that misbehaves is stopped alone. Rejected requests (4xx) are no longer replayed, and a bot that is not assigned is stopped. Lavalink: a node that refuses or never finishes its handshake no longer freezes bot start-up."
         - "Fixes: the desktop app no longer invents a ! prefix when importing a cloud bot (it overwrote the real prefix); two simultaneous saves of local data no longer fail; a file that is too big now states its limit instead of saying there is no room; guildCreate only fires when the bot is really added; the Tools tab no longer disappears on a cloud bot at load."
     fr:
@@ -932,6 +932,6 @@ entries:
         - "Commandes : Copier… dans le menu d'une commande (mention cliquable, nom, ID, sous-commandes), et les modules installés passent en tête de la page Boutique sur ordinateur."
         - "Compteur de caractères dans les champs de texte : gris, puis orange, puis rouge à l'approche de la limite."
         - "Les Réglages du Studio s'alignent sur ceux de l'application (accueil en groupes, détails, composants partagés), avec une ligne Version, ainsi que le Stockage et les packs."
-        - "Site de statut public : historique de disponibilité sur 90 jours, temps de réponse par région, incidents et maintenances avec flux RSS et Atom et abonnements par webhook Discord, en 9 langues."
+        - "Site de statut public (status.bot-creator.fr) : historique de disponibilité sur 90 jours, temps de réponse par région, incidents et maintenances avec flux RSS et Atom et abonnements par webhook Discord, en 9 langues."
         - "Runner : chaque bot peut tourner dans son propre processus, si bien qu'un bot fautif est arrêté seul. Les requêtes refusées (4xx) ne sont plus rejouées et un bot non assigné est arrêté. Lavalink : un nœud qui refuse ou ne termine jamais sa poignée de main ne fige plus le démarrage du bot."
         - "Corrections : l'application desktop n'invente plus de préfixe ! à l'import d'un bot du cloud (il écrasait le vrai préfixe) ; deux enregistrements simultanés de données locales n'échouent plus ; un fichier trop gros annonce sa limite au lieu de dire qu'il n'y a plus de place ; guildCreate ne se déclenche que pour un vrai ajout du bot ; l'onglet Outils ne disparaît plus sur un bot cloud au chargement."
