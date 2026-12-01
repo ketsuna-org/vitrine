@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Channel"
+title: $deleteChannelsByName[]
+function_name: deleteChannelsByName
+syntax: '$deleteChannelsByName[channelName;(channelName2);(...)]'
 ---
 
 # $deleteChannelsByName

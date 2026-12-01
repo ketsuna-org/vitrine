@@ -5,12 +5,12 @@ translation_key: docs
 category: "Moderation"
 function_name: ignoreLinks
 syntax: $ignoreLinks
-description: Accepted for compatibility with BDFD scripts; in this engine it does nothing and returns an empty string.
+description: Accepted for compatibility with BibiScript scripts; in this engine it does nothing and returns an empty string.
 ---
 
 # $ignoreLinks
 
-`$ignoreLinks` is accepted by the engine so that existing BDFD scripts still run, but it has **no effect**: it does not inspect the triggering message, does not stop the command and sends nothing.
+`$ignoreLinks` is accepted by the engine so that existing BibiScript scripts still run, but it has **no effect**: it does not inspect the triggering message, does not stop the command and sends nothing.
 
 ## Syntax
 

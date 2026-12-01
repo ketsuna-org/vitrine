@@ -5,14 +5,14 @@ translation_key: docs
 category: "Audit log"
 function_name: fetchAuditLogCount
 syntax: $fetchAuditLogCount[guildID;actionType;(executorID);(targetID)]
-description: Counts the entries of the server's audit log that match a type, an executor and a target. Bot Creator function, not in BDFD.
+description: Counts the entries of the server's audit log that match a type, an executor and a target. Bot Creator function, not in BibiScript.
 ---
 
 # $fetchAuditLogCount
 
 The `$fetchAuditLogCount` function **returns the number of audit log entries** that match the filters. It reads the 1000 latest entries, so the result never exceeds `1000`. It changes nothing.
 
-This function does not exist in BDFD: it is specific to Bot Creator.
+This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

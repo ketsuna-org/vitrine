@@ -3,6 +3,9 @@ layout: doc
 translation_key: docs
 description: Starts a new action row for buttons.
 category: "Components & Interactions"
+title: $addActionRow[]
+function_name: addActionRow
+syntax: '$addActionRow[(id);(containerId)]'
 ---
 
 # $addActionRow

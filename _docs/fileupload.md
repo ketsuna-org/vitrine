@@ -7,7 +7,7 @@ function_name: fileUpload
 syntax: $fileUpload[path;content;(encoding);(contentType)]
 description: "Writes or replaces a file of the bot in the account storage"
 ---
-$fileUpload writes a file that belongs to this bot (no other bot can read it) in the storage of the account that owns the bot. It counts against the account storage quota (included files of the plan plus storage packs). A file is 25 MB at most. Writing to an existing path replaces it.
+$fileUpload writes a file that belongs to this bot (no other bot can read it) in the storage of the account that owns the bot. It counts against the account storage quota (included files of the plan plus storage packs). A file is at most one tenth of the account storage quota, between 25 MB and 200 MB. Writing to an existing path replaces it.
 
 On desktop, a bot that runs locally writes in a folder of the computer instead, with the same rules (and no quota).
 

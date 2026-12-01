@@ -4,7 +4,7 @@ title: $getReactions
 translation_key: docs
 category: "Moderation"
 function_name: getReactions
-syntax: $getReactions[channelID;messageID;separator;emoji]
+syntax: $getReactions[channelID;messageID;separator;emoji;(type)]
 description: Returns the list of the users who reacted to a message with a given emoji, separated by the chosen separator.
 ---
 
@@ -15,7 +15,7 @@ The function `$getReactions[]` retrieves the **users who reacted** to a message 
 ## Syntax
 
 ```
-$getReactions[channelID;messageID;separator;emoji]
+$getReactions[channelID;messageID;separator;emoji;(type)]
 ```
 
 ## Parameters
@@ -25,6 +25,7 @@ $getReactions[channelID;messageID;separator;emoji]
 | `channelID` | The ID of the channel containing the message. Required. |
 | `messageID` | The ID of the target message. Required. |
 | `separator` | The text inserted between each user name. Required (may be empty). |
+| `type` | Optional. `normal` (default), `super` for the super reactions, or `all` for both (each user once). Any other value raises `The reaction type must be normal, super or all.` |
 | `emoji` | The emoji to read. Unicode (`👍`), custom (`<:name:ID>` or `<a:name:ID>`), the ID of a custom emoji, or a `:name:` alias known to the engine. Required. |
 
 ## Return Value

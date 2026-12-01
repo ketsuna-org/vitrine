@@ -17,8 +17,8 @@ $deleteEmojis[guildID;emojis]
 
 ## Parameters
 
-- **guildID** *(id, required)* — The guild to delete emotes from
-- **emojis** *(text, required)* — The emojis to delete
+- **guildID** *(id, required)* — The guild to delete emotes from. Leave it empty for the current server
+- **emojis** *(text, required)* — The emojis to delete: an ID, the emoji itself (`<:name:id>`) or its name. An unknown name is an error (`Unknown emoji <name>.`)
 
 ## Return Value
 

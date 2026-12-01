@@ -7,7 +7,7 @@ function_name: setGuildMemberVar
 syntax: $setGuildMemberVar[name;value] or $setGuildMemberVar[name;value;User ID] or $setGuildMemberVar[name;value;User ID;Guild ID]
 description: "Stores a value into a guild-member-scoped variable. Alias: $setMemberVar. Writes to the current member's variable, or to a specific member when IDs are provided."
 ---
-$setGuildMemberVar stores a value persistently in the BDFD database under a guild-member-scoped variable. The context key is composed as `guildId:userId`, making the value unique per user per server. $setMemberVar is an exact alias.
+$setGuildMemberVar stores a value persistently in the BibiScript database under a guild-member-scoped variable. The context key is composed as `guildId:userId`, making the value unique per user per server. $setMemberVar is an exact alias.
 
 When called with two arguments, it sets the variable for the current command author in the current guild. When a User ID is provided, it sets for that user in the current guild. When both User ID and Guild ID are provided, it sets for the exact guild-member combination. An empty User ID or Guild ID counts as omitted. The function takes 2 to 4 arguments. If the server or the user is missing (for example in a DM), the error `A server and user are required for guildMember variables.` is raised.
 

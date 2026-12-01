@@ -5,7 +5,7 @@ translation_key: docs
 category: "Translations"
 function_name: tIn
 syntax: $tIn[locale;key;(arguments...)]
-description: Returns a translated text of the bot in a chosen language. Not in BDFD.
+description: Returns a translated text of the bot in a chosen language. Not in BibiScript.
 ---
 
 # $tIn

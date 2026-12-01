@@ -5,9 +5,9 @@ translation_key: docs
 category: "Music"
 function_name: resumeTrack
 syntax: $resumeTrack
-description: "Resumes the current paused track."
+description: "Resumes a paused track (alias of $resumeMusic)."
 ---
-# $resumeTrack — Resumes the current paused track.
+# $resumeTrack — Resumes a paused track (alias of $resumeMusic)
 
 ## Syntax
 
@@ -15,22 +15,23 @@ description: "Resumes the current paused track."
 $resumeTrack
 ```
 
+## Behavior
+
+Resumes playback after a pause. It behaves exactly like [$resumeMusic](/docs/resumemusic/). Returns an empty string.
+
+The music functions need the bot to be connected to a voice channel with a Lavalink node; without an active player the call reports the same error as `$resumemusic`.
+
 ## Parameters
 
 None.
 
 ## Return Value
 
-- Boolean.
-
-## Usage
-
-```
-$resumeTrack → result
-```
+An empty string.
 
 ## Example
 
 ```bdfd
 $resumeTrack
+$description[Playback resumed.]
 ```

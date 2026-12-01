@@ -5,12 +5,12 @@ translation_key: docs
 category: "Cooldown"
 function_name: resetCooldown
 syntax: $resetCooldown[(normal|server|global)]
-description: Hands back a cooldown claimed with $cooldown, $serverCooldown or $globalCooldown. Not in BDFD.
+description: Hands back a cooldown claimed with $cooldown, $serverCooldown or $globalCooldown. Not in BibiScript.
 ---
 
 # $resetCooldown
 
-`$resetCooldown` **releases a cooldown** previously claimed by `$cooldown`, `$serverCooldown` or `$globalCooldown`, for example when the rest of the script fails after the cooldown was taken. This function does not exist in BDFD.
+`$resetCooldown` **releases a cooldown** previously claimed by `$cooldown`, `$serverCooldown` or `$globalCooldown`, for example when the rest of the script fails after the cooldown was taken. This function does not exist in BibiScript.
 
 ## Syntax
 

@@ -33,3 +33,7 @@ $wsJoin opens the connection of a **WebSocket source** declared on the bot's Web
 $wsJoin[partie;$channelID]
 Following the game in this channel.
 ```
+
+## JavaScript bots
+
+The same operations exist in JavaScript as `await bc.ws.join(source, context?)`, `bc.ws.send(source, message)`, `bc.ws.close(source)` and `bc.ws.status(source)`. A failing call rejects with an error whose `code` is the same `ws_*` code. In a source's workflow, the event is in `bc.ws.event` (`event`, `message`, `json`, `payload('a.b')`, `context`, `reconnected`, `gapMs`, `closeCode`, `closeReason`, `error`).

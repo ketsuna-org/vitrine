@@ -1,7 +1,11 @@
 ---
 layout: doc
+title: $reply[]
 translation_key: docs
 category: "Embed & Message"
+function_name: reply
+syntax: $reply[(channelId;messageId)]
+description: "Sends the command's main response as a reply to an existing message."
 ---
 
 # $reply

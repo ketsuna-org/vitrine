@@ -5,14 +5,14 @@ translation_key: docs
 category: "Moderation"
 function_name: setRoleColors
 syntax: $setRoleColors[roleID;color;(secondaryColor);(tertiaryColor);(reason)]
-description: Sets the colors of a role, including the gradient and holographic styles of servers with 3 boosts. Bot Creator function, not in BDFD.
+description: Sets the colors of a role, including the gradient and holographic styles of servers with 3 boosts. Bot Creator function, not in BibiScript.
 ---
 
 # $setRoleColors
 
 The `$setRoleColors` function **changes the colors of a role**: a single color, a gradient (two colors) or the holographic style (three colors). It does not return anything.
 
-Gradient and holographic roles need a server with at least 3 boosts. This function does not exist in BDFD: it is specific to Bot Creator.
+Gradient and holographic roles need a server with at least 3 boosts. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

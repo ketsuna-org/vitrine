@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Misc"
+title: $serverVerificationLvl[]
+function_name: serverVerificationLvl
+syntax: '$serverVerificationLvl'
 ---
 
 # $serverVerificationLvl

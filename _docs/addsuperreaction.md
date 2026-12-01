@@ -10,7 +10,7 @@ description: Adds a super reaction from the bot to a specific message.
 
 # $addSuperReaction
 
-Adds a super reaction from the bot to a specific message. Super reactions are Discord's animated "burst" reactions. This function is a Bot Creator extension: it does not exist in the official BDFD wiki.
+Adds a super reaction from the bot to a specific message. Super reactions are Discord's animated "burst" reactions. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki.
 
 ## Syntax
 
@@ -24,7 +24,7 @@ $addSuperReaction[channelID;messageID;emoji]
 |---|---|
 | `channelID` | **Required.** The ID of the channel containing the message (digits only, otherwise `Invalid Discord ID.`). |
 | `messageID` | **Required.** The ID of the message (digits only). |
-| `emoji` | **Required.** A Unicode emoji, a custom emoji in `<:name:ID>` / `<a:name:ID>` form, a custom emoji ID, or a BDFD alias such as `:name:`. An empty or invalid emoji raises an error. |
+| `emoji` | **Required.** A Unicode emoji, a custom emoji in `<:name:ID>` / `<a:name:ID>` form, a custom emoji ID, or a BibiScript alias such as `:name:`. An empty or invalid emoji raises an error. |
 
 All 3 arguments are required; fewer or more is refused ("Invalid argument count").
 

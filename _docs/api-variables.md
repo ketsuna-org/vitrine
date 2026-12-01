@@ -34,6 +34,8 @@ curl -H "Authorization: Bearer $BCM_KEY" \
   "$BASE/variables/guild/welcome_channel?scope_id=123456789012345678"
 ```
 
+A single value is always returned whole (up to the 16 KB limit). In a list, each value is cut to a short preview (`{"_truncated": true, "bytes": N, "preview": "..."}`); add `full=true` to get whole values. With `full=true` a page holds at most 3 values: follow `next_cursor` for the rest.
+
 **Example response** (one value)
 
 ```json

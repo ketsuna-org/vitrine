@@ -4,8 +4,8 @@ title: $canvasDrawText[]
 translation_key: docs
 category: Image & Canvas
 function_name: canvasDrawText
-syntax: $canvasDrawText[text;x;y;fontSize;color;(textAlign);(maxWidth);(container)]
-description: Draws text on the current canvas at a position, with a font size, color and optional alignment inside a maximum width.
+syntax: $canvasDrawText[text;x;y;fontSize;color;(textAlign);(maxWidth);(container);(font)]
+description: Draws text on the current canvas at a position, with a font size, color and optional alignment inside a maximum width, in a built-in bitmap font or in Geist.
 ---
 $canvasDrawText draws a line of text on the current canvas. It returns an empty string.
 
@@ -22,10 +22,11 @@ Canvas functions work on the **current canvas**, the last one made with `$canvas
 | `textAlign` | Optional. `center` or `right` (left otherwise). It only has an effect when `maxWidth` is greater than 0. |
 | `maxWidth` | Optional. Width of the box in which the text is aligned, starting at `x`. It does not wrap or cut the text. |
 | `container` | Optional. Name of a container defined earlier with `$canvasContainer`: the x/y position is then offset by the container's x/y. An unknown name means no offset. |
+| `font` | Optional. `geist` (regular weight), `geist-medium` or `geist-bold`. Geist draws Latin letters with accents, Greek and Cyrillic, and the sizes 16, 22, 24, 32 and 48 (the nearest one is used). Empty or any other value keeps the built-in bitmap font. |
 
 ## Behavior
 
-- Only the characters of the built-in fonts are drawn: letters outside basic ASCII (such as `é`, `ü`, `ç`), `€` and emoji are not drawn in tests.
+- Without `font`, only the characters of the built-in fonts are drawn: letters outside basic ASCII (such as `é`, `ü`, `ç`), `€` and emoji are not drawn in tests.
 - A line break in the text starts a new line.
 - The text is cut off at the edges of the canvas; nothing is wrapped.
 - Sequences written `((name))` are removed from the text (no variables are available there).

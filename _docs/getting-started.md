@@ -24,7 +24,7 @@ Download the app for [mobile or desktop](/download/). Create a Discord applicati
 | Mode | When to use | Documentation |
 |------|-------------|---------------|
 | **Blocks** | Visual actions and workflows | [Blocks reference](/docs/blocks/) |
-| **BibiScript** | Text and `$functions`, run by the native interpreter | [What is BibiScript?](/docs/bibiscript/) · [Function reference](/docs/) |
+| **BibiScript** | Text and `$functions`, run by the native BibiScript interpreter | [BibiScript Function Reference](/docs/) |
 | **BDJS (JavaScript)** | Full scripting power | [JavaScript API](/docs/javascript/) |
 
 In BibiScript, [$scriptLanguage](/docs/scriptlanguage/) returns the language of the native interpreter (`BibiScript`).

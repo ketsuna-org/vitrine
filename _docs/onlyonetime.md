@@ -5,12 +5,12 @@ translation_key: docs
 category: "Cooldown"
 function_name: onlyOneTime
 syntax: $onlyOneTime[script;user|server|global;(errorMessage)]
-description: Runs a script only once per user, per server or for everybody. Later uses are refused. Not in BDFD.
+description: Runs a script only once per user, per server or for everybody. Later uses are refused. Not in BibiScript.
 ---
 
 # $onlyOneTime
 
-`$onlyOneTime` **runs its script a single time**. The first time it is reached, the script runs and the claim is taken. Every later use is refused: the script stops and `errorMessage` is the response. Re-arm it with [`$resetOneTime`](/docs/resetonetime/). This function does not exist in BDFD.
+`$onlyOneTime` **runs its script a single time**. The first time it is reached, the script runs and the claim is taken. Every later use is refused: the script stops and `errorMessage` is the response. Re-arm it with [`$resetOneTime`](/docs/resetonetime/). This function does not exist in BibiScript.
 
 It is useful for one-time rewards, a "claim your gift" command, a giveaway code that only one person can take, or a setup command that must not run twice.
 

@@ -5,14 +5,14 @@ translation_key: docs
 category: "Audit log"
 function_name: fetchAuditLog
 syntax: $fetchAuditLog[guildID;actionType;property;(index);(executorID);(targetID)]
-description: Reads one property of an entry of the server's audit log (executor, target, type, date, reason, changes). Bot Creator function, not in BDFD.
+description: Reads one property of an entry of the server's audit log (executor, target, type, date, reason, changes). Bot Creator function, not in BibiScript.
 ---
 
 # $fetchAuditLog
 
 The `$fetchAuditLog` function **reads an entry of the server's audit log** and returns one of its properties: who did it, to whom, what, when, why, and what changed. Entries are numbered from the most recent (`1`). It changes nothing.
 
-This function does not exist in BDFD: it is specific to Bot Creator. To record a reason when your bot acts, see `$auditLogReason`.
+This function does not exist in BibiScript: it is specific to Bot Creator. To record a reason when your bot acts, see `$auditLogReason`.
 
 ## Syntax
 

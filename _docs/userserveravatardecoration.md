@@ -5,12 +5,12 @@ translation_key: docs
 category: "Entity Info"
 function_name: userServerAvatarDecoration
 syntax: $userServerAvatarDecoration[userID;(format)]
-description: Returns the URL of the avatar decoration of the member's server profile, or an empty string if they have none. Bot Creator function, not in BDFD.
+description: Returns the URL of the avatar decoration of the member's server profile, or an empty string if they have none. Bot Creator function, not in BibiScript.
 ---
 
 # $userServerAvatarDecoration
 
-The `$userServerAvatarDecoration` function returns the **URL of the avatar decoration of a member's server profile**. It reads the member of the server, not the global profile of the user. This function does not exist in BDFD: it is specific to Bot Creator.
+The `$userServerAvatarDecoration` function returns the **URL of the avatar decoration of a member's server profile**. It reads the member of the server, not the global profile of the user. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

@@ -5,7 +5,7 @@ translation_key: docs
 category: "Entity Info"
 function_name: executionTime
 syntax: $executionTime
-description: Returns the execution time of the current command in milliseconds. Helps measure BDFD code performance.
+description: Returns the execution time of the current command in milliseconds. Helps measure BibiScript code performance.
 ---
 
 # $executionTime

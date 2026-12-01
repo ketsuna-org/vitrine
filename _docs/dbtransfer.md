@@ -4,8 +4,8 @@ title: $dbTransfer
 translation_key: docs
 category: "Database"
 function_name: dbTransfer
-syntax: $dbTransfer[collection;fromId;toId;path;amount]
-description: Moves an amount from one document to another in a single atomic step. Not in BDFD.
+syntax: $dbTransfer[collection;fromId;toId;path;amount;(returnValue)]
+description: Moves an amount from one document to another in a single atomic step. Not in BibiScript.
 ---
 
 # $dbTransfer
@@ -15,7 +15,7 @@ description: Moves an amount from one document to another in a single atomic ste
 ## Syntax
 
 ```
-$dbTransfer[collection;fromId;toId;path;amount]
+$dbTransfer[collection;fromId;toId;path;amount;(returnValue)]
 ```
 
 ## Parameters
@@ -27,8 +27,11 @@ $dbTransfer[collection;fromId;toId;path;amount]
 | `toId` | Document that receives. Created if needed. |
 | `path` | Dotted path of the number in both documents. |
 | `amount` | A positive number. |
+| `returnValue` | Optional - `yes` to return the result, `no` to return nothing. Absent: a call written on its own prints nothing, a call used as a value (`$var[r;$dbSet[...]]`) returns it. Any other value raises an error. |
 
 ## Return value
+
+Used on its own in a script, the function prints nothing, so no revision or JSON leaks into the message. Used as a value of another function, or with `returnValue` set to `yes`, it returns the result below.
 
 - `true` when done.
 - Empty when refused or failed.

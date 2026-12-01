@@ -5,14 +5,14 @@ translation_key: docs
 category: "Moderation"
 function_name: setRoleIcon
 syntax: $setRoleIcon[roleID;(icon);(reason)]
-description: Sets or removes the icon of a role (servers with boost level 2). Bot Creator function, not in BDFD.
+description: Sets or removes the icon of a role (servers with boost level 2). Bot Creator function, not in BibiScript.
 ---
 
 # $setRoleIcon
 
 The `$setRoleIcon` function **sets the icon of a role**: an image or a Unicode emoji shown next to the role name. It does not return anything.
 
-Role icons need a server with at least boost level 2. This function does not exist in BDFD: it is specific to Bot Creator.
+Role icons need a server with at least boost level 2. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

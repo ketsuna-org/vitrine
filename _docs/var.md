@@ -8,7 +8,7 @@ syntax: $var[name] / $var[name;value]
 description: Reads or writes a temporary variable scoped to the current execution. In read mode (1 parameter), returns the stored value. In write mode (2+ parameters), sets the variable and returns void.
 ---
 
-$var is the primary function for working with temporary variables in BDFD. Temporary variables exist only during the current command execution and are not persisted between commands. They are ideal for intermediate calculations, formatting results, or passing data between functions within the same command block.
+$var is the primary function for working with temporary variables in BibiScript. Temporary variables exist only during the current command execution and are not persisted between commands. They are ideal for intermediate calculations, formatting results, or passing data between functions within the same command block.
 
 ## Read vs Write Mode
 

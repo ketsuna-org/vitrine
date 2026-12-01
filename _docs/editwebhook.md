@@ -10,7 +10,7 @@ description: Renames a webhook or moves it to another channel.
 
 # $editWebhook
 
-Renames a webhook or moves it to another channel. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching block.
+Renames a webhook or moves it to another channel. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching block.
 
 ## Syntax
 

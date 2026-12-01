@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addSeparator[]
+function_name: addSeparator
+syntax: '$addSeparator[(divider);(spacing);(containerId)]'
 ---
 
 # $addSeparator

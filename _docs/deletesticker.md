@@ -10,7 +10,7 @@ description: Deletes a custom sticker of the server.
 
 # $deleteSticker
 
-Deletes a custom sticker of the server. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching action.
+Deletes a custom sticker of the server. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching action.
 
 ## Syntax
 

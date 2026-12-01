@@ -53,7 +53,7 @@ Every command starts with a fixed, non-removable **Command Trigger** block (for 
 {% app_entry kind="slash" name="ping" %}
 </div>
 
-A command is built either with **Visual (Graph)**, with **BDFD Code**, or with **JavaScript**; the blocks described on this page belong to the first mode. A BDFD script can be converted to a graph and back: see [BDFD and Graph](/fr/docs/bdfd-graph/) (French).
+A command is built either with **Visual (Graph)**, with **BibiScript Code**, or with **JavaScript**; the blocks described on this page belong to the first mode. A BibiScript script can be converted to a graph and back: see [BibiScript and Graph](/fr/docs/bdfd-graph/) (French).
 
 ### Under the hood: how a block is saved
 
@@ -215,15 +215,15 @@ Each project is built from the real blocks; open a block to see its fields.
 
 ---
 
-## Every BDFD function is available as a block
+## Every BibiScript function is available as a block
 
-Blocks and BDFD run on the same native engine, so nothing you can write in BDFD is out of reach of the visual editor. Every function of the engine is a block of its own, with its name as title and one field per argument: `$floorDiv`, `$mod`, `$hash`, `$seededRandom`, `$createForumPost`, `$forumTags`, `$setThreadTags`, `$canvasTileGrid`, `$channelMessageCount`, `$listVars`, the atomic variables `$increment`, `$compareAndSetVar`, `$tryLock` and `$unlock`, and every other function of the [BDFD function reference](/docs/). A function that already has a dedicated block (send a message, wait, log...) appears once, under that block.
+Blocks and BibiScript run on the same native engine, so nothing you can write in BibiScript is out of reach of the visual editor. Every function of the engine is a block of its own, with its name as title and one field per argument: `$floorDiv`, `$mod`, `$hash`, `$seededRandom`, `$createForumPost`, `$forumTags`, `$setThreadTags`, `$canvasTileGrid`, `$channelMessageCount`, `$listVars`, the atomic variables `$increment`, `$compareAndSetVar`, `$tryLock` and `$unlock`, and every other function of the [BibiScript function reference](/docs/). A function that already has a dedicated block (send a message, wait, log...) appears once, under that block.
 
 1. Search the function by its name in the block palette and add it.
 2. Fill one field per argument. Fields are named as in the function's documentation and optional arguments are marked. Variables `((...))` work like in any other block.
 3. The returned value is stored under the block key: read it in the next blocks with `((action.<key>))`.
 
-Arguments use BDFD syntax, so write `\;` for a literal semicolon and `$name[...]` to nest another function. The list is generated from the engine itself: a function added to Bot Creator shows up as a block without an update of the editor.
+Arguments use BibiScript syntax, so write `\;` for a literal semicolon and `$name[...]` to nest another function. The list is generated from the engine itself: a function added to Bot Creator shows up as a block without an update of the editor.
 
 ---
 

@@ -3,6 +3,9 @@ layout: doc
 translation_key: docs
 description: Adds an interactive button to a message (legacy style).
 category: "Components & Interactions"
+title: $addButton[]
+function_name: addButton
+syntax: '$addButton[newRow;customIdOrURL;label;style;(disabled);(emoji);(messageId)]'
 ---
 
 # $addButton

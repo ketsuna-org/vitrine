@@ -10,7 +10,7 @@ description: Revokes an invite.
 
 # $deleteInvite
 
-Revokes an invite. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching block.
+Revokes an invite. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching block.
 
 ## Syntax
 

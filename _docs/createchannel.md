@@ -5,7 +5,7 @@ translation_key: docs
 category: "Moderation"
 function_name: createChannel
 syntax: $createChannel[name;type;(categoryID);(reason);(returnID)]
-description: Creates a new channel on the server. Supports text, voice, category, stage and forum channels.
+description: Creates a new channel on the server. Supports text, announcement, voice, category, stage, forum and media channels.
 ---
 
 # $createChannel
@@ -23,7 +23,7 @@ $createChannel[name;type;(categoryID);(reason);(returnID)]
 | Parameter | Description |
 |---|---|
 | `name` | Required. Name of the channel (1 to 100 characters). |
-| `type` | Required. One of `text`, `voice`, `category`, `stage`, `forum` (case-insensitive). Any other value raises `Invalid BDFD channel type.` |
+| `type` | Required. One of `text`, `announcement`, `voice`, `category`, `stage`, `forum`, `media` (case-insensitive). Any other value raises `Invalid BibiScript channel type.` |
 | `categoryID` | Optional. ID of the parent category. It must be a category of the current server; a category cannot itself have a parent (`Categories cannot have a parent category.`). If the argument is written, it cannot be empty (`Invalid channel ID.`), except when a `reason` follows: `$createChannel[name;text;;reason]` creates the channel with no parent. Omit it for no parent. |
 | `reason` | Optional. Reason recorded in the server's audit log (up to 512 characters). Empty, or absent, uses the reason set with `$auditLogReason`, if any. |
 | `returnID` | Optional. `yes`/`true`/`y` returns the ID of the created channel; `no`/`false`/`n` or empty (default) returns nothing. Any other value raises `returnID must be yes or no.` |

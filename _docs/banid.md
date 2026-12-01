@@ -3,7 +3,7 @@ layout: doc
 title: $banID
 category: "Moderation"
 function_name: banID
-syntax: $banID[(reason);(userID)]
+syntax: $banID[(reason);(userID);(deleteDays)]
 description: Bans a user ID, with the reason as the first argument. In a prefix command, an omitted ID falls back to the last word of the message; in a slash command it is an error.
 locale: en
 translation_key: doc-banid
@@ -19,6 +19,7 @@ translation_key: doc-banid
 $banID
 $banID[reason]
 $banID[reason;userID]
+$banID[reason;userID;deleteDays]
 ```
 
 ## Parameters
@@ -26,11 +27,12 @@ $banID[reason;userID]
 | Parameter | Description |
 |---|---|
 | `reason` | Optional. Reason for the ban, at most 512 characters (empty by default). |
+| `deleteDays` | Optional. From 0 to 7: also deletes the messages the user sent during that many days. Default: 0. Any other value raises an error. |
 | `userID` | ID of the user to ban: decimal digits only (`0xDE` or `+222` are refused). Prefix command: if empty, the last word of the message. Slash command: required (use `$message[option]`, which is the ID of a user option). A missing or invalid ID raises "Missing or invalid user ID.". |
 
 ## Return value
 
-Returns an empty string. The function does not delete past messages of the user (0 days of messages deleted).
+Returns an empty string. The messages of the user are deleted only when `deleteDays` is above 0.
 
 ## Behavior
 

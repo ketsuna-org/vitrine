@@ -5,7 +5,7 @@ translation_key: docs
 category: "Database"
 function_name: dbLastError
 syntax: $dbLastError
-description: Gives the typed error of the last `$db*` call: conflict, quota, not_found, needs_index or timeout. Empty when it worked. Not in BDFD.
+description: Gives the typed error of the last `$db*` call: conflict, quota, not_found, needs_index or timeout. Empty when it worked. Not in BibiScript.
 ---
 
 # $dbLastError

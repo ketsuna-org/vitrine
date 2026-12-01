@@ -9,7 +9,7 @@ description: Error handling block — catches runtime errors in the try body and
 ---
 # $try / $catch / $endTry — Error Handling
 
-The `$try` family of tokens provides structured error handling in BDFD scripts. Instead of letting a runtime error crash the entire action sequence, you can wrap risky code in a `$try` block and handle failures gracefully inside `$catch`. These are **structural tokens** processed at the parser level.
+The `$try` family of tokens provides structured error handling in BibiScript scripts. Instead of letting a runtime error crash the entire action sequence, you can wrap risky code in a `$try` block and handle failures gracefully inside `$catch`. These are **structural tokens** processed at the parser level.
 
 ## Block Structure
 
@@ -33,7 +33,7 @@ Inside the `$catch` block, the `$error` variable provides access to the caught e
 
 | Usage                | Returns                                       |
 |----------------------|-----------------------------------------------|
-| `$error`             | The full error text (with a BDFD location prefix of the form `BDFD L<line>:<column> $function: ...`) |
+| `$error`             | The full error text (with a BibiScript location prefix of the form `BibiScript L<line>:<column> $function: ...`) |
 | `$error[message]`    | The error message alone, without the location prefix |
 | `$error[command]`    | The name of the command that caused the error |
 | `$error[source]`     | The source line or context of the error       |

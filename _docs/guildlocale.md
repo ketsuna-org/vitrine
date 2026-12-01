@@ -5,7 +5,7 @@ translation_key: docs
 category: "Translations"
 function_name: guildLocale
 syntax: $guildLocale
-description: Returns the preferred language of the server. Not in BDFD.
+description: Returns the preferred language of the server. Not in BibiScript.
 ---
 
 # $guildLocale

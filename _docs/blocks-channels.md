@@ -3,7 +3,7 @@ layout: doc
 title: Blocks — channels, permissions and tickets
 category: "Blocks"
 api_type: blocks
-description: Create Channel, Edit Channel Permissions and Remove Channel with the real blocks of the app; explicit ticket creation instead of incomplete BDFD helpers.
+description: Create Channel, Edit Channel Permissions and Remove Channel with the real blocks of the app; explicit ticket creation instead of incomplete BibiScript helpers.
 ---
 
 # Channel Blocks

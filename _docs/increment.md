@@ -4,7 +4,7 @@ title: $increment[]
 translation_key: docs
 category: "Variables"
 function_name: increment
-syntax: $increment[variable;(amount);(scope);(target);(guildID);(returnValue)]
+syntax: $increment[variable;(amount);(scope);(target);(guildID)]
 description: "Adds to a number variable and returns the new value. An empty variable counts as 0."
 ---
 # $increment — Adds to a number variable and returns the new value
@@ -12,7 +12,7 @@ description: "Adds to a number variable and returns the new value. An empty vari
 ## Syntax
 
 ```
-$increment[variable;(amount);(scope);(target);(guildID);(returnValue)]
+$increment[variable;(amount);(scope);(target);(guildID)]
 ```
 
 ## Parameters
@@ -22,7 +22,6 @@ $increment[variable;(amount);(scope);(target);(guildID);(returnValue)]
 - **scope** *(text, optional)* — `user` (default, per member of the server), `member`, `server`, `channel`, `message` or `global`.
 - **target** *(ID, optional)* — The user, server, channel or message. Default: the current one.
 - **guildID** *(ID, optional)* — For `user`/`member`: another server.
-- **returnValue** *(true/false, optional)* — Default: `true`. With `false`, the variable is still updated but the function returns nothing (empty text).
 
 ## Return Value
 

@@ -3,6 +3,9 @@ description: Ends a function block started with $func.
 layout: doc
 translation_key: docs
 category: "Misc"
+title: $funcEnd[]
+function_name: funcEnd
+syntax: '$funcEnd'
 ---
 
 # $funcEnd

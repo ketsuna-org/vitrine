@@ -5,9 +5,9 @@ translation_key: docs
 category: "Server Helpers"
 function_name: cloneChannel
 syntax: $cloneChannel[channelID;(name);(reason)]
-description: "Creates a copy of a channel and returns the ID of the new one: same type, topic, age restriction, slowmode and category."
+description: "Creates a copy of a channel and returns the ID of the new one: same type, topic, age restriction, slowmode, category and permissions."
 ---
-# $cloneChannel — Creates a copy of a channel and returns the ID of the new one: same type, topic, age restriction, slowmode and category
+# $cloneChannel — Creates a copy of a channel and returns the ID of the new one: same type, topic, age restriction, slowmode, category and permissions
 
 ## Syntax
 
@@ -33,7 +33,7 @@ $cloneChannel[123456;ticket-copy]
 
 ## Important Notes
 
-- Permission overrides are NOT copied: set them with `$editChannelPerms`.
+- The permission overrides of the channel are copied too. An override the bot is not allowed to set (a role above its own) is skipped; the channel is still created.
 - Announcement, media and thread channels cannot be cloned.
 
 ## Example

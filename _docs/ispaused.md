@@ -5,9 +5,9 @@ translation_key: docs
 category: "Music"
 function_name: isPaused
 syntax: $isPaused
-description: "Check whether the music player is paused."
+description: "Returns true when the music player of the server is paused."
 ---
-# $isPaused — Check whether the music player is paused.
+# $isPaused — Is the player paused?
 
 ## Syntax
 
@@ -15,22 +15,26 @@ description: "Check whether the music player is paused."
 $isPaused
 ```
 
+## Behavior
+
+Alias of `$lavalinkIsPaused`. Returns `true` when the player is paused and `false` otherwise, including when nothing is playing.
+
 ## Parameters
 
 None.
 
 ## Return Value
 
-- Boolean.
-
-## Usage
-
-```
-$isPaused → result
-```
+`true` or `false`.
 
 ## Example
 
 ```bdfd
-$isPaused
+$if[$isPaused==true]
+$resumeTrack
+$description[Resumed.]
+$else
+$pauseTrack
+$description[Paused.]
+$endif
 ```

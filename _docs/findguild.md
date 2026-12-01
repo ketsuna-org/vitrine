@@ -17,7 +17,7 @@ $findGuild[query;(returnguild)]
 
 ## Parameters
 
-- **query** *(text, required)* — The id or guild name to find
+- **query** *(text, required)* — The id, the name or an invite link (`https://discord.gg/code`) of a guild the bot is in
 - **returnguild** *(boolean, optional)* — Returns the current guild id if none found
 
 ## Return Value

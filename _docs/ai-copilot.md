@@ -22,7 +22,7 @@ The Copilot is not available in the Steam build of the app.
 ## What it can do
 
 - **Check a bot.** Read its settings, commands, workflows, variables and recent errors, then explain what is wrong.
-- **Create and edit commands.** Write a command as a BDFD script (or in JavaScript on a JavaScript bot), validate it, then save it. It can also patch an existing command instead of rewriting it.
+- **Create and edit commands.** Write a command as a BibiScript script (or in JavaScript on a JavaScript bot), validate it, then save it. It can also patch an existing command instead of rewriting it.
 - **Create workflows.** Build event workflows and scheduled workflows, including a repeat interval or a cron schedule on JavaScript bots.
 - **Change bot settings.** Status, nickname, avatar and text-command prefix.
 - **Start and stop a bot**, and restore an earlier version of a command or workflow.
@@ -123,4 +123,4 @@ Your messages and the context needed to answer (bot configuration, commands, too
 
 - The Copilot can be wrong. Read what it proposes, especially before approving a change on a bot that is running for a community.
 - It follows the same rules as the rest of the app: it cannot reach bots outside your account or the bot of the conversation.
-- To learn the building blocks it uses, see [Getting started]({{ '/docs/getting-started/' | relative_url }}) and the [BDFD function reference]({{ '/docs/' | relative_url }}).
+- To learn the building blocks it uses, see [Getting started]({{ '/docs/getting-started/' | relative_url }}) and the [BibiScript function reference]({{ '/docs/' | relative_url }}).

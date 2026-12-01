@@ -16,7 +16,7 @@ Bot Creator offers three authoring modes. Understanding how the runtime handles 
 | Mode | Format | Execution Engine | Primary Reference |
 |---|---|---|---|
 | **Blocks (Graph)** | Visual graph / JSON graph | Native Dart Engine (graph runner) | [Blocks Guide](/docs/blocks/) & [Dictionary](/docs/blocks-dictionary/) |
-| **BibiScript (BDFD)** | Text & `$functions` | Native AST interpreter (Dart) | [Function Reference](/docs/) |
+| **BibiScript (BibiScript)** | Text & `$functions` | Native AST interpreter (Dart) | [Function Reference](/docs/) |
 | **BDJS (JavaScript)** | JavaScript ES6+ | QuickJS / Node Sandbox | [JavaScript API](/docs/javascript/) |
 
 ---
@@ -40,7 +40,7 @@ Commands saved in the former list-of-actions format are converted to a graph whe
 
 Discord interactions (Slash Commands, Buttons, Select Menus, Modals) have strict protocol constraints:
 1. **Initial Acknowledgment (3-second deadline):**
-   - When a BDFD script runs for an interaction, the runner acknowledges (defers) the interaction before executing the script (`interaction.acknowledge()`), unless the script source contains `$newModal`, `$callWorkflow`, `$eval` or `$funcCall`: a modal must be the immediate initial response, and those functions may open one.
+   - When a BibiScript script runs for an interaction, the runner acknowledges (defers) the interaction before executing the script (`interaction.acknowledge()`), unless the script source contains `$newModal`, `$callWorkflow`, `$eval` or `$funcCall`: a modal must be the immediate initial response, and those functions may open one.
 2. **Implicit Slash Response in BibiScript:**
    - Text written outside functions is gathered into a pending response buffer, and embeds and components declared with functions are added to the same response.
    - When the script finishes, the engine sends this buffer as the interaction response.
@@ -68,7 +68,7 @@ $sendMessage[Hello $username!]
 ```
 
 3. **Ephemeral Visibility:**
-   - To make an interaction reply private (visible only to the user who triggered it), add the `$ephemeral` function (no arguments) in BDFD:
+   - To make an interaction reply private (visible only to the user who triggered it), add the `$ephemeral` function (no arguments) in BibiScript:
    ```bdfd
    $ephemeral
    This message is only visible to you.
@@ -76,8 +76,8 @@ $sendMessage[Hello $username!]
    - In Blocks, set `"ephemeral": true` on the `respondWithMessage` node.
 
 4. **Interaction Reply vs Channel Send:**
-   - **Replying to the interaction**: Use raw text / `$ephemeral` in BDFD, or `respondWithMessage` in Blocks.
-   - **Sending a message in another channel**: Use `$channelSendMessage[channelID;content;(replyMessageID)]` in BDFD, or `sendMessage` with `channelId` in Blocks.
+   - **Replying to the interaction**: Use raw text / `$ephemeral` in BibiScript, or `respondWithMessage` in Blocks.
+   - **Sending a message in another channel**: Use `$channelSendMessage[channelID;content;(replyMessageID)]` in BibiScript, or `sendMessage` with `channelId` in Blocks.
 
 ---
 
@@ -122,7 +122,7 @@ Saved in the bot's database across restarts.
 
 ## 3. Slash Command Options
 
-In a BDFD slash command, read an option with `$message[optionName]`: when the command is a slash command, `$message[name]` returns the value of the option `name` (an empty string if it was not given).
+In a BibiScript slash command, read an option with `$message[optionName]`: when the command is a slash command, `$message[name]` returns the value of the option `name` (an empty string if it was not given).
 
 ```bdfd
 Reason: $message[reason]
@@ -148,7 +148,7 @@ Read the full walkthrough: **[Complete Ticket System Guide](/docs/tickets/)**.
 
 ## 5. Golden Rules for Language Models (LLMs / MCP)
 
-1. **Strict Separation:** Never mix Blocks JSON with BDFD syntax (use the explicit BDFD <-> Graph conversion instead, see [BDFD and Graph](/fr/docs/bdfd-graph/)). A `sendMessage` block takes a JSON payload `{ "content": "..." }`, not a string `$sendMessage[...]`.
+1. **Strict Separation:** Never mix Blocks JSON with BibiScript syntax (use the explicit BibiScript <-> Graph conversion instead, see [BibiScript and Graph](/fr/docs/bdfd-graph/)). A `sendMessage` block takes a JSON payload `{ "content": "..." }`, not a string `$sendMessage[...]`.
 2. **Zero Invented Functions:** Never document or suggest non-existent functions such as `$let`, `$sendResponse`, `$respondWithMessage`, or `$slashOption`. The engine does not report them; it prints them back as text.
 3. **Respect `incomplete` Status:** Alert users to the limitations of functions whose page is marked incomplete (for example `$closeTicket`).
 4. **Clean Acknowledgment:** In slash commands, prefer the implicit reply (or `$ephemeral`) without doubling up with a `$sendMessage`.

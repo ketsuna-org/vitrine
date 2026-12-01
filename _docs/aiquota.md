@@ -31,7 +31,7 @@ $aiQuota
 
 ## Important Notes
 
-- Unlike BDFD there is no daily quota of 10,000 tokens: this is the balance of your AI credits (purchased, won on the roulette or granted).
+- Unlike BibiScript there is no daily quota of 10,000 tokens: this is the balance of your AI credits (purchased, won on the roulette or granted).
 
 ## Example
 

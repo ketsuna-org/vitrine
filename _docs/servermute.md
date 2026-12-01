@@ -10,7 +10,7 @@ description: Server-mutes or unmutes a member in voice.
 
 # $serverMute
 
-Server-mutes or unmutes a member in voice. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching block.
+Server-mutes or unmutes a member in voice. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching block.
 
 ## Syntax
 

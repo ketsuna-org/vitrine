@@ -77,7 +77,7 @@ $endif
 ## Notes
 
 - `$mentioned[1]` is convenient for commands that target a single user.
-- Because `returnSelf` defaults to `yes` (BDFD's historical default), use `$mentioned[1;no]` in every guard and every moderation script: it gives an empty string when nobody is mentioned.
+- Because `returnSelf` defaults to `yes` (BibiScript's historical default), use `$mentioned[1;no]` in every guard and every moderation script: it gives an empty string when nobody is mentioned.
 - Use `$userExists[$mentioned[1;no]]` to validate that the mentioned user exists.
 
 

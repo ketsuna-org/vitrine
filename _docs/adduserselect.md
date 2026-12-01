@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addUserSelect[]
+function_name: addUserSelect
+syntax: '$addUserSelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID)]'
 ---
 
 # $addUserSelect

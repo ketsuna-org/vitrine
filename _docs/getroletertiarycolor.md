@@ -5,14 +5,14 @@ translation_key: docs
 category: "Moderation"
 function_name: getRoleTertiaryColor
 syntax: $getRoleTertiaryColor[roleID]
-description: Gets the tertiary color of a Discord role (six uppercase hexadecimal digits), or an empty string when the role has none. Bot Creator function, not in BDFD.
+description: Gets the tertiary color of a Discord role (six uppercase hexadecimal digits), or an empty string when the role has none. Bot Creator function, not in BibiScript.
 ---
 
 # $getRoleTertiaryColor
 
 The function `$getRoleTertiaryColor[]` retrieves the third color of a holographic role. Servers with at least 3 boosts can give roles several colors; `$getRoleColor` only returns the primary one.
 
-This function does not exist in BDFD: it is specific to Bot Creator.
+This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

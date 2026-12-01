@@ -4,8 +4,8 @@ title: $dbPull
 translation_key: docs
 category: "Database"
 function_name: dbPull
-syntax: $dbPull[collection;id;path;value]
-description: Removes every occurrence of a value from a list in a document. Not in BDFD.
+syntax: $dbPull[collection;id;path;value;(returnValue)]
+description: Removes every occurrence of a value from a list in a document. Not in BibiScript.
 ---
 
 # $dbPull
@@ -15,7 +15,7 @@ description: Removes every occurrence of a value from a list in a document. Not 
 ## Syntax
 
 ```
-$dbPull[collection;id;path;value]
+$dbPull[collection;id;path;value;(returnValue)]
 ```
 
 ## Parameters
@@ -26,8 +26,11 @@ $dbPull[collection;id;path;value]
 | `id` | Document id, 1 to 128 bytes. Often a Discord ID. |
 | `path` | Dotted path of the list. Missing counts as an empty list. |
 | `value` | The value. Read as JSON when valid (`3`, `"text"`, `{"id":1}`), as text otherwise. |
+| `returnValue` | Optional - `yes` to return the result, `no` to return nothing. Absent: a call written on its own prints nothing, a call used as a value (`$var[r;$dbSet[...]]`) returns it. Any other value raises an error. |
 
 ## Return value
+
+Used on its own in a script, the function prints nothing, so no revision or JSON leaks into the message. Used as a value of another function, or with `returnValue` set to `yes`, it returns the result below.
 
 - The new revision.
 - Empty on a handled error.

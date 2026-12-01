@@ -4,8 +4,8 @@ title: $getInviteInfo
 translation_key: docs
 category: "Moderation"
 function_name: getInviteInfo
-syntax: $getInviteInfo[code;property]
-description: Gets a property of a Discord invite from its code (channel, creation date, inviter, temporary status, number of uses).
+syntax: $getInviteInfo[codeOrLink;property]
+description: Gets a property of a Discord invite from its code or link (channel, server, inviter, member counts, expiry, uses…).
 ---
 
 # $getInviteInfo
@@ -15,15 +15,15 @@ The function `$getInviteInfo[]` allows **retrieving a property** of a Discord in
 ## Syntax
 
 ```
-$getInviteInfo[code;property]
+$getInviteInfo[codeOrLink;property]
 ```
 
 ## Parameters
 
 | Parameter | Description |
 |---|---|
-| `code` | The invite code (e.g. `abc123` for `discord.gg/abc123`). Required, must not be empty. |
-| `property` | The property to read, among: `channel`, `creationDate`, `inviter`, `isTemporary`, `uses`. Required, case-sensitive. |
+| `codeOrLink` | The invite code (`abc123`) or a link (`discord.gg/abc123`, `https://discord.com/invite/abc123`). Required, must not be empty. |
+| `property` | Required. The five historical properties `channel`, `creationDate`, `inviter`, `isTemporary`, `uses` (case-sensitive), or `code`, `channelID`, `guildID`, `guildName`, `inviterID`, `memberCount`, `onlineCount`, `expiresAt`, `maxUses`, `json`. See `$inviteInfo`. |
 
 ## Return Value
 

@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Permission"
+title: $checkUsersPerms[]
+function_name: checkUsersPerms
+syntax: '$checkUsersPerms[userID;permission1;(permission2);(...)]'
 ---
 
 # $checkUsersPerms

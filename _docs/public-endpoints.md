@@ -17,10 +17,9 @@ These routes answer without an API key and without an account. Base URL: `https:
 | `GET /docs/{slug}.json` | One documentation page as JSON | Cached 5 minutes |
 | `GET` / `POST /mcp/docs` | Read-only documentation MCP server | See [MCP servers]({{ '/docs/mcp/' | relative_url }}) |
 | `GET /v1/openapi.json` | OpenAPI 3.1 contract of `/v1` | None |
-| `POST /v1/preview` | Run a BDFD script in the sandbox | 20 per minute per IP address |
+| `POST /v1/preview` | Run a BibiScript script in the sandbox | 20 per minute per IP address |
 | `GET /v1/examples/{page}` | The examples of a documentation page with their results | Cached 1 hour |
 | `GET /premiums-list` | Discord IDs of Premium accounts | 60 per minute per IP address, cached 5 minutes |
-| `GET /public/bots/{botId}` | Public status page of a bot (HTML) | |
 | `GET /public/bot-files/{token}` | A file shared with a temporary link | Link expires |
 | `GET /healthz` | Health check | |
 
@@ -28,7 +27,7 @@ Documentation, contract, preview, examples and the Premium list send `Access-Con
 
 ## Documentation as JSON
 
-Every page of this documentation (the 800+ BDFD functions, the JavaScript API, the blocks and the guides) is available as JSON, in English.
+Every page of this documentation (the 800+ BibiScript functions, the JavaScript API, the blocks and the guides) is available as JSON, in English.
 
 ```bash
 curl https://api.bot-creator.fr/docs/index.json
@@ -54,7 +53,7 @@ curl https://api.bot-creator.fr/docs/abs.json
 
 ## Public preview
 
-`POST /v1/preview` runs a BDFD script in the sandbox and returns the messages it would send, without a key, a bot or a Discord connection. It uses a sample world: an empty database and a sample author, channel and server. Nothing is sent or stored.
+`POST /v1/preview` runs a BibiScript script in the sandbox and returns the messages it would send, without a key, a bot or a Discord connection. It uses a sample world: an empty database and a sample author, channel and server. Nothing is sent or stored.
 
 ```bash
 curl -X POST https://api.bot-creator.fr/v1/preview \
@@ -66,7 +65,7 @@ The body is `{ "script", "scenario"? }`. The script is at most 20,000 characters
 
 ## Documentation examples
 
-`GET /v1/examples/{page}` returns the BDFD examples of a documentation page (same slug as `/docs/{slug}.json`) together with the message each one produces. Results are computed in advance with the real engine, so nothing runs when you call it. An unknown page answers `404 page_not_found`.
+`GET /v1/examples/{page}` returns the BibiScript examples of a documentation page (same slug as `/docs/{slug}.json`) together with the message each one produces. Results are computed in advance with the real engine, so nothing runs when you call it. An unknown page answers `404 page_not_found`.
 
 ```json
 {
@@ -86,10 +85,6 @@ The body is `{ "script", "scenario"? }`. The script is at most 20,000 characters
 ## Premium list
 
 `GET /premiums-list` returns a JSON array with the Discord IDs (strings) of the accounts with an active Premium plan, and nothing else. Only accounts signed in with Discord appear. A change can take a few minutes to show. Example: `["123456789012345678","234567890123456789"]`.
-
-## Bot status page
-
-`GET /public/bots/{botId}` is the public status page of a bot: its state and its availability over the last 7 or 30 days (`?days=7`, 30 by default). It returns HTML in the language of the `Accept-Language` header, French by default, and answers `404` for an unknown bot.
 
 ## Shared file links
 

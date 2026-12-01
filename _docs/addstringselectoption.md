@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addStringSelectOption[]
+function_name: addStringSelectOption
+syntax: '$addStringSelectOption[label;value;(description);(emoji);(default);(menuId)]'
 ---
 
 # $addStringSelectOption

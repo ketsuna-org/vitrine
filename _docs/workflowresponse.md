@@ -30,7 +30,7 @@ $workflowResponse[(property)]
 
 - **Type**: String
 - Without argument: `WORKFLOW_OK:` followed by the entry point of the workflow that was called (for example `WORKFLOW_OK:main`).
-- With `property`: the named result of the last workflow (for a BDFD script workflow, `output` is the text it produced and `script` is `BDFD_OK`); an empty string if there is none.
+- With `property`: the named result of the last workflow (for a BibiScript script workflow, `output` is the text it produced and `script` is `BDFD_OK`); an empty string if there is none.
 - An empty string if no workflow has been called yet.
 
 ## Behavior

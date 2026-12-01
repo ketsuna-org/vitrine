@@ -22,7 +22,7 @@ $description[text;(embedIndex)]
 
 | Parameter | Description |
 |---|---|
-| `text` | The text of the description. Supports Discord markdown, line breaks, emojis, and interpolation of BDFD functions/variables. |
+| `text` | The text of the description. Supports Discord markdown, line breaks, emojis, and interpolation of BibiScript functions/variables. |
 | `embedIndex` | Optional. Index of the targeted embed, from 1 to 10 (1 by default, also when empty). Any other value is an error. |
 
 ## Return value

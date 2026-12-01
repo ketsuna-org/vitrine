@@ -5,9 +5,9 @@ translation_key: docs
 category: "Control Flow"
 function_name: eval
 syntax: $eval[bdfdCode]
-description: Dynamically parses and executes a string of BDFD code at runtime. The code is treated as a sub-script and executed inline.
+description: Dynamically parses and executes a string of BibiScript code at runtime. The code is treated as a sub-script and executed inline.
 ---
-`$eval` takes text, parses it as BDFD code and runs it in the current script.
+`$eval` takes text, parses it as BibiScript code and runs it in the current script.
 
 ## Syntax
 
@@ -20,7 +20,7 @@ Exactly one argument; two arguments are rejected (`Invalid argument count for $e
 ## How It Works
 
 1. The argument is evaluated like any other argument: functions written inside it run **first**, and their results are put into the text.
-2. That resulting text is then parsed as BDFD code. `$eval` is the only function that turns text back into code; a `$` that comes from a variable or from `$replaceText` is otherwise just text.
+2. That resulting text is then parsed as BibiScript code. `$eval` is the only function that turns text back into code; a `$` that comes from a variable or from `$replaceText` is otherwise just text.
 3. The parsed code runs in the same invocation as the caller (same context and variables).
 4. When the script is producing a response (the normal case), the text produced by the evaluated code is written into the response where `$eval` stands, and `$eval` itself returns an empty string. Text written before `$eval` is flushed before the evaluated code runs.
 5. A function name that does not exist in the evaluated text is not an error: it stays as literal text.

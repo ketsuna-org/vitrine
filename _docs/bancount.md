@@ -5,12 +5,12 @@ translation_key: docs
 category: "Moderation"
 function_name: banCount
 syntax: $banCount[(guildID)]
-description: Returns the number of users banned from a server. Bot Creator function, not in BDFD.
+description: Returns the number of users banned from a server. Bot Creator function, not in BibiScript.
 ---
 
 # $banCount
 
-The function `$banCount` **returns the number of users banned** from a server. It is useful for server information commands and moderation statistics. This function does not exist in BDFD: it is specific to Bot Creator.
+The function `$banCount` **returns the number of users banned** from a server. It is useful for server information commands and moderation statistics. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

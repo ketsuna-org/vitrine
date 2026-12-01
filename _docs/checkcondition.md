@@ -53,7 +53,7 @@ You can write conditions inside `$if` directly (e.g., `$if[$getUserVar[gold]>0]`
 
 ## Common Pitfalls
 
-- Using a single `=` instead of `==` — BDFD requires double equals for equality.
+- Using a single `=` instead of `==` — BibiScript requires double equals for equality.
 - Expecting boolean-like truthiness — `$checkCondition` returns a **string** (`true` or `false`); an empty or otherwise non-comparison argument is an error, not `false`.
 - Passing the operator as a separate argument (`$checkCondition[>;a;b]`): the function takes exactly one argument.
 

@@ -4,26 +4,27 @@ title: $addFile[]
 translation_key: docs
 category: "Embed & Message"
 function_name: addFile
-syntax: $addFile[url;(spoiler)]
-description: Adds a file component (Components V2) to the message being built.
+syntax: $addFile[file;(spoiler);(containerId)]
+description: Shows a file attached to the message as a component (Components V2), optionally inside a container.
 ---
 
 # $addFile[] — File Component
 
-`$addFile[]` adds a **file component** to the message being built. The component points to the given URL; Discord displays it in the message.
+`$addFile[]` shows a **file attached to the message** as a component. Discord only displays files that are attached to the same message: attach the file first with `$addAttachment[]`, `$fileAttach[]` or `$attachImage[]`, then give its name here.
 
 ## Syntax
 
 ```
-$addFile[url;(spoiler)]
+$addFile[file;(spoiler);(containerId)]
 ```
 
 ## Parameters
 
 | Parameter | Required | Default | Description |
 |-----------|-------------|--------|-------------|
-| `url` | Yes | — | URL of the file. The engine does not check or download it, it is passed as is to the component. |
+| `file` | Yes | — | Name of the attached file, for example `report.pdf`. A value written `attachment://report.pdf` is accepted too. |
 | `spoiler` | No | `no` | `yes`/`true` to mark the file as a spoiler, `no`/`false` otherwise. An empty value means `no`; any other value is an error (`Expected yes or no, got "..."`). |
+| `containerId` | No | — | ID of a container created with `$addContainer[id]`: the file is placed inside it (`Container <id> not found.` otherwise). |
 
 ## Return value
 
@@ -35,32 +36,29 @@ A file is a *rich* (Components V2) component. When the message contains one, it 
 
 ## Examples
 
-### Attaching a file
+### Attaching and showing a file
 
 ```bdfd
-$addTextDisplay[Here is the requested chart]
-$addFile[https://cdn.example.com/chart.png]
+$attachment[Sales: 42;report.txt;true]
+$addTextDisplay[Here is the requested report]
+$addFile[report.txt]
 ```
 
-### Spoiler file
+`$attachment[...;true]` builds the file from a text; `$addAttachment[https://example.com/report.pdf;report.pdf]` takes it from an address.
+
+### Spoiler file inside a container
 
 ```bdfd
-$addTextDisplay[Warning: ending spoiler!]
-$addFile[https://cdn.example.com/spoiler_endgame.png;yes]
+$addAttachment[https://example.com/ending.png;ending.png]
+$addContainer[box]
+$addTextDisplay[Warning: ending spoiler!;box]
+$addFile[ending.png;yes;box]
 ```
 
-### Multiple files
+### A file of the bot
 
 ```bdfd
-$addTextDisplay[Configuration files]
-$addFile[https://files.example.com/logs.txt]
-$addFile[https://files.example.com/config.json]
+$fileAttach[exports/week-12.csv;week-12.csv]
+$addTextDisplay[Export of the week]
+$addFile[week-12.csv]
 ```
-
-## Notes
-
-- Multiple `$addFile[]` calls can be used in the same message.
-- Do not confuse this with `$addModalFileUpload[]`, which is for interactive modals.
-- `$addFile[]` ends the section opened by a previous `$addSection`: following components are not added to it.
-- `$addFile[]` has no container name. In a script that uses names, the file attaches to the message itself; in a script that names nothing, it goes inside the latest `$addContainer`.
-- A Components V2 message holds at most 40 components (the file counts as one).

@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addChannelSelect[]
+function_name: addChannelSelect
+syntax: '$addChannelSelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID);(channelTypes)]'
 ---
 
 # $addChannelSelect

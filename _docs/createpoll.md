@@ -10,7 +10,7 @@ description: Posts a Discord poll in a channel and returns the message ID.
 
 # $createPoll
 
-Posts a Discord poll in a channel and returns the message ID. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching block.
+Posts a Discord poll in a channel and returns the message ID. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching block.
 
 ## Syntax
 

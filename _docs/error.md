@@ -28,7 +28,7 @@ $error[type]
 
 | Usage | Returns |
 |-------|---------|
-| `$error` | The full error text, with its location prefix: `BDFD L<line>:<column> $function: message` |
+| `$error` | The full error text, with its location prefix: `BibiScript L<line>:<column> $function: message` |
 | `$error[message]` | The error message alone, without the location prefix |
 | `$error[command]` | The function that failed, with its `$` (for example `$sum`) |
 | `$error[source]` | The source line where the error occurred (trimmed) |

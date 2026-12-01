@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addTextDisplay[]
+function_name: addTextDisplay
+syntax: '$addTextDisplay[content;(containerId)]'
 ---
 
 # $addTextDisplay

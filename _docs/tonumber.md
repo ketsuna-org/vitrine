@@ -5,7 +5,7 @@ translation_key: docs
 category: "Math & Text"
 function_name: tonumber
 syntax: $toNumber[value;(fallback)]
-description: "Converts a text such as `416`, ` 416 ` or `"416"` into a number."
+description: 'Converts a text such as `416`, ` 416 ` or `"416"` into a number.'
 ---
 # $toNumber — Converts a text such as `416`, ` 416 ` or `"416"` into a number.
 

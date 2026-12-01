@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Misc"
+title: $funcReturn[]
+function_name: funcReturn
+syntax: '$funcReturn[value]'
 ---
 
 # $funcReturn

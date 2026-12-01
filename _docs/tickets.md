@@ -3,6 +3,7 @@ layout: doc
 title: Complete Guide — Support Ticket System
 category: "Blocks"
 api_type: general
+sidebar_context: guides
 description: Robust, production-ready Discord ticket system. Private channel creation, granular permission management, interactive button messages, and clean deletion.
 permalink: /docs/tickets/
 ---
@@ -12,7 +13,7 @@ permalink: /docs/tickets/
 Building a private support system on Discord requires orchestrating **channel creation**, **explicit permission configuration**, **interactive components** (Discord buttons), and **clean deletion** upon closing.
 
 > [!NOTE]
-> **About the BDFD helpers.** `$newTicket` also creates a private channel (`@everyone` cannot view it; the author and the bot can), but it offers no control over the permissions and has no close button. `$closeTicket` is flagged as an incomplete compatibility function: it deletes the current channel whenever its name contains `ticket`, without checking who runs it. This guide builds the same flow explicitly, so you choose the category, the permissions and the close button.
+> **About the BibiScript helpers.** `$newTicket` also creates a private channel (`@everyone` cannot view it; the author and the bot can), but it offers no control over the permissions and has no close button. `$closeTicket` is flagged as an incomplete compatibility function: it deletes the current channel whenever its name contains `ticket`, without checking who runs it. This guide builds the same flow explicitly, so you choose the category, the permissions and the close button.
 
 ---
 
@@ -56,7 +57,7 @@ To ensure total confidentiality for conversations between the user and staff:
 The last three blocks depend on the channel created by the first one: they read its ID with `((action.ticket_chan))`, the **Action Key** of *Create Channel*. Replace the category ID with your private support category.
 
 <details class="block-json-ref">
-<summary>The same flow written in BDFD Code mode</summary>
+<summary>The same flow written in BibiScript Code mode</summary>
 <pre><code class="language-bdfd">;; 1. Create text channel under the private category
 $var[ticketChan;$createChannel[ticket-$username;text;123456789012345678]]
 
@@ -155,7 +156,7 @@ When a member or moderator clicks the **Close Ticket** button (`customId: close_
 </div>
 
 <details class="block-json-ref">
-<summary>The same flow written in BDFD Code mode</summary>
+<summary>The same flow written in BibiScript Code mode</summary>
 <pre><code class="language-bdfd">;; 1. Immediately acknowledge the click to prevent the Discord 3s timeout
 🔒 Close requested by $username. Deleting this channel in 3 seconds...
 

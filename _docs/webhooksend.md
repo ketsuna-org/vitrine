@@ -4,7 +4,7 @@ title: $webhookSend
 translation_key: docs
 category: "Webhooks & Integrations"
 function_name: webhookSend
-syntax: $webhookSend[webhookURL;(content);(title);(url);(description);(color);(authorName);(authorIconURL);(footerText);(footerIconURL);(thumbnailURL);(imageURL);(timestamp)]
+syntax: $webhookSend[webhookURL;(content);(title);(url);(description);(color);(authorName);(authorIconURL);(footerText);(footerIconURL);(thumbnailURL);(imageURL);(timestamp);(threadID);(postName);(tags)]
 description: Sends a message (text and/or embed) through a Discord webhook, merging it with the data staged by the other $webhook functions.
 ---
 
@@ -20,7 +20,7 @@ $webhookSend[webhookURL;(content);(title);(url);(description);(color);(authorNam
 
 ## Parameters
 
-Between 1 and 13 arguments are accepted; only `webhookURL` is required. An empty or omitted optional argument leaves what was staged untouched.
+Between 1 and 16 arguments are accepted; only `webhookURL` is required. An empty or omitted optional argument leaves what was staged untouched.
 
 | # | Parameter | Description |
 |---|---|---|
@@ -36,6 +36,9 @@ Between 1 and 13 arguments are accepted; only `webhookURL` is required. An empty
 | 10 | `footerIconURL` | Embed footer icon (`http`/`https`); only used when `footerText` is set. |
 | 11 | `thumbnailURL` | Embed thumbnail (`http`/`https`). |
 | 12 | `imageURL` | Embed image (`http`/`https`). |
+| 14 | `threadID` | Optional. Sends the message into this existing thread or forum post. |
+| 15 | `postName` | Optional. Starts a new post with this title (the webhook must belong to a forum or media channel; 100 characters at most). Not with `threadID`. |
+| 16 | `tags` | Optional. Tag IDs of the new post, separated by commas. |
 | 13 | `timestamp` | `yes`/`true` adds the current time to the embed; `no`/`false` does nothing; any other non-empty value raises `Invalid timestamp boolean.` |
 
 ## Return Value

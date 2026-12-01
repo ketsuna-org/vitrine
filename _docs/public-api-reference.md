@@ -38,9 +38,9 @@ Base URL: `https://api.bot-creator.fr`. Send `Authorization: Bearer bcm_k_...` o
 
 | Route | Scope | Description |
 |---|---|---|
-| `POST /v1/bots/{botId}/preview` | `read:bots` | Run a BDFD script in the sandbox with sample values and get the messages it would send (content, embeds, components). Body `{ "script" or "command_id", "scenario"? }`. Nothing is sent to Discord or written. `429 sandbox_busy`, `503 sandbox_unavailable` |
+| `POST /v1/bots/{botId}/preview` | `read:bots` | Run a BibiScript script in the sandbox with sample values and get the messages it would send (content, embeds, components). Body `{ "script" or "command_id", "scenario"? }`. Nothing is sent to Discord or written. `429 sandbox_busy`, `503 sandbox_unavailable` |
 | `POST /v1/preview` | none (no key) | Same preview with an example context only: empty database, sample author, channel and server. Body `{ "script", "scenario"? }`. Limited to 20 per minute per IP address, script up to 20,000 characters. Meant for documentation and playgrounds |
-| `GET /v1/examples/{page}` | none (no key) | The BDFD examples of a documentation page (slug as in `/docs/{slug}.json`) with the message each one produces, computed in advance by the real engine. Nothing is executed; cached for one hour |
+| `GET /v1/examples/{page}` | none (no key) | The BibiScript examples of a documentation page (slug as in `/docs/{slug}.json`) with the message each one produces, computed in advance by the real engine. Nothing is executed; cached for one hour |
 
 ### Preview scenario
 
@@ -112,6 +112,18 @@ The files the bot keeps with `$fileUpload` and `bc.files`. The path of a file go
 | `DELETE /v1/bots/{botId}/files?path=` | `write:files` | Delete, idempotent |
 | `POST /v1/bots/{botId}/files/link` | `read:files` | Temporary public link. Body `{ "path", "ttl_seconds"? }` |
 
+## Alerts by server
+
+Alerts (RSS, YouTube, Twitch, Bluesky) of a Discord server, the same as `$createAlert` and `bc.alert`. Every call names the server with `guild_id`. Details on [Alerts by server]({{ '/docs/api-alerts/' | relative_url }}).
+
+| Route | Scope | Description |
+|---|---|---|
+| `GET /v1/bots/{botId}/alerts?guild_id=` | `read:bots` | The alerts of the server and the limits that apply |
+| `POST /v1/bots/{botId}/alerts` | `write:settings` | Create an alert and start it |
+| `POST /v1/bots/{botId}/alerts/{alertId}/pause` | `write:settings` | Pause. Body `{ "guild_id" }` |
+| `POST /v1/bots/{botId}/alerts/{alertId}/resume` | `write:settings` | Resume. Body `{ "guild_id" }` |
+| `DELETE /v1/bots/{botId}/alerts/{alertId}?guild_id=` | `write:settings` | Delete |
+
 ## Database
 
 Collections and documents in three kinds of space: Discord servers (`/guilds/{spaceId}`), Discord users (`/users/{spaceId}`) and the bot itself (`/bot-space/{spaceId}`). Every `.../{space}` prefix below stands for `/v1/bots/{botId}/guilds/{spaceId}`, `/v1/bots/{botId}/users/{spaceId}` or `/v1/bots/{botId}/bot-space/{spaceId}`. Details on [Database overview]({{ '/docs/api-database/' | relative_url }}).
@@ -146,7 +158,6 @@ These routes need no API key. They are described on [Open endpoints]({{ '/docs/p
 | `GET /docs/{slug}.json` | One documentation page as JSON |
 | `GET`, `POST /mcp/docs` | Read-only documentation MCP server, see [MCP servers]({{ '/docs/mcp/' | relative_url }}) |
 | `GET /premiums-list` | Discord IDs of Premium accounts |
-| `GET /public/bots/{botId}` | Public status page of a bot |
 | `GET /public/bot-files/{token}` | A temporary shared file link |
 | `GET /healthz` | Health check |
 

@@ -5,11 +5,11 @@ translation_key: docs
 category: "Flags & Debug"
 function_name: logQuota
 syntax: $logQuota
-description: Returns the log quota value supplied by the execution context (the log.quota variable), or 1000 if none is supplied.
+description: Returns a positive log quota value (1000 unless the execution context supplies one), so quota checks from the original BibiScript keep working. It does not count the logs you emit.
 ---
 # $logQuota
 
-The function `$logQuota` returns a log quota value. It does not count the logs you emit.
+The function `$logQuota` returns a log quota value. It exists for compatibility with the original BibiScript: it always returns a positive value, so a script that checks it has enough quota before logging keeps working. It is a fixed value: it does not count the logs you emit. On a hosted bot the actual limit is 600 `$log` lines per minute and per bot.
 
 ## Syntax
 
@@ -30,6 +30,7 @@ None. Any argument is refused ("Invalid argument count").
 
 - The value is **not** decreased by calls to `$log[]`: the engine keeps no counter.
 - No plan or subscription is consulted.
+- It never reaches zero, so a "enough quota?" check always passes.
 
 ## Examples
 

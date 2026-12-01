@@ -5,14 +5,14 @@ translation_key: docs
 category: "Moderation"
 function_name: getRoleSecondaryColor
 syntax: $getRoleSecondaryColor[roleID]
-description: Gets the secondary color of a Discord role (six uppercase hexadecimal digits), or an empty string when the role has none. Bot Creator function, not in BDFD.
+description: Gets the secondary color of a Discord role (six uppercase hexadecimal digits), or an empty string when the role has none. Bot Creator function, not in BibiScript.
 ---
 
 # $getRoleSecondaryColor
 
 The function `$getRoleSecondaryColor[]` retrieves the second color of a gradient role. Servers with at least 3 boosts can give roles several colors; `$getRoleColor` only returns the primary one.
 
-This function does not exist in BDFD: it is specific to Bot Creator.
+This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

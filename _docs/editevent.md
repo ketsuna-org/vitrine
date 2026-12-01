@@ -10,7 +10,7 @@ description: Edits one setting of a scheduled event.
 
 # $editEvent
 
-Edits one setting of a scheduled event. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching action.
+Edits one setting of a scheduled event. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching action.
 
 ## Syntax
 

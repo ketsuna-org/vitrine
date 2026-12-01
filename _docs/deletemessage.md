@@ -1,7 +1,11 @@
 ---
 layout: doc
+title: $deleteMessage[]
 translation_key: docs
 category: "Embed & Message"
+function_name: deleteMessage
+syntax: $deleteMessage[channelId;messageId;(reason)]
+description: "Deletes a specific message, identified by its channel ID and message ID."
 ---
 
 # $deleteMessage

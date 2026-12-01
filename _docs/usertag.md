@@ -5,14 +5,14 @@ translation_key: docs
 category: "Entity Info"
 function_name: userTag
 syntax: $userTag[(userID)]
-description: Returns the server tag a user displays next to their name (for example "BCS"), or an empty string when they display none. Bot Creator function, not in BDFD.
+description: Returns the server tag a user displays next to their name (for example "BCS"), or an empty string when they display none. Bot Creator function, not in BibiScript.
 ---
 
 # $userTag
 
 The `$userTag` function returns the **server tag** of a user: the short tag (up to 4 characters) that Discord shows next to the name of members who have chosen to display a server's tag, for example `BCS` in "Garder500 [BCS]".
 
-This function does not exist in BDFD: it is specific to Bot Creator. To get the username, use `$username`.
+This function does not exist in BibiScript: it is specific to Bot Creator. To get the username, use `$username`.
 
 ## Syntax
 

@@ -5,12 +5,12 @@ translation_key: docs
 category: "Entity Info"
 function_name: userServerBanner
 syntax: $userServerBanner[userID;(size);(format)]
-description: Returns the URL of the member's server profile banner, or an empty string if they have none. Bot Creator function, not in BDFD.
+description: Returns the URL of the member's server profile banner, or an empty string if they have none. Bot Creator function, not in BibiScript.
 ---
 
 # $userServerBanner
 
-The `$userServerBanner` function returns the **URL of the banner of a member's server profile**. It is ready to use: no need to build the CDN URL from a hash. This function does not exist in BDFD: it is specific to Bot Creator.
+The `$userServerBanner` function returns the **URL of the banner of a member's server profile**. It is ready to use: no need to build the CDN URL from a hash. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

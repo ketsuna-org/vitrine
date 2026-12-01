@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addVoiceSelect[]
+function_name: addVoiceSelect
+syntax: '$addVoiceSelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID)]'
 ---
 
 # $addVoiceSelect

@@ -22,7 +22,7 @@ It takes 1 to 100 arguments.
 
 1. The `name` (trimmed, required) is looked up among the workflows of the same bot. If it does not exist: `Workflow not found: <name>.`
 2. The arguments are matched against the argument definitions of the called workflow (see below). A missing required argument is an error (`Missing required workflow argument "<name>"`).
-3. The workflow runs from start to finish. A BDFD script workflow runs in the same execution context (shared variables) and must use the `native-v1` backend (`Called BDFD workflow must select native-v1: <name>.`).
+3. The workflow runs from start to finish. A BibiScript script workflow runs in the same execution context (shared variables) and must use the `native-v1` backend (`Called BibiScript workflow must select native-v1: <name>.`).
 4. Its results are stored and can be read with `$workflowResponse`. `$callWorkflow` itself always returns an empty string.
 5. Execution continues in the calling script, unless the called workflow stopped (`$stop`), in which case the calling script stops too.
 
@@ -52,7 +52,7 @@ Inside the called workflow, the arguments are available as the variables `arg.<n
 
 - `$workflowResponse` (no argument) returns `WORKFLOW_OK:<entryPoint>`.
 - `$workflowResponse[key]` returns one result of the called workflow (empty if the key does not exist).
-- For a called BDFD script workflow, the keys include `output` (the text produced by the script) and `script` (`BDFD_OK`).
+- For a called BibiScript script workflow, the keys include `output` (the text produced by the script) and `script` (`BDFD_OK`).
 
 ```bdfd
 $callWorkflow[add;5;3]

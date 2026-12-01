@@ -5,12 +5,12 @@ translation_key: docs
 category: "Stickers"
 function_name: createSticker
 syntax: $createSticker[name;image;tags;(description);(reason);(returnID);(guildID)]
-description: Creates a custom sticker on the server from an image URL. Bot Creator function; BDFD's $addSticker is also supported.
+description: Creates a custom sticker on the server from an image URL. Bot Creator function; BibiScript's $addSticker is also supported.
 ---
 
 # $createSticker
 
-The function `$createSticker` **creates a custom sticker** on a server from an image URL. It returns the ID of the sticker only when `returnID` is `yes`. It is the creation counterpart of `$editSticker`, `$deleteSticker` and `$listStickers`. The BDFD function `$addSticker` is also supported (see below).
+The function `$createSticker` **creates a custom sticker** on a server from an image URL. It returns the ID of the sticker only when `returnID` is `yes`. It is the creation counterpart of `$editSticker`, `$deleteSticker` and `$listStickers`. The BibiScript function `$addSticker` is also supported (see below).
 
 ## Syntax
 
@@ -46,13 +46,13 @@ $sendMessage[Sticker created!]
 $createSticker[party;https://example.com/party.png;party;;;yes]
 ```
 
-### BDFD form: `$addSticker`
+### BibiScript form: `$addSticker`
 
 ```bdfd
 $addSticker[party;https://example.com/party.png;party;A party sticker;yes;$guildID]
 ```
 
-`$addSticker[name;url;tags;(description);(returnID);(guildID)]` is the same function with the argument order of BDFD (no `reason`: use `$auditLogReason`).
+`$addSticker[name;url;tags;(description);(returnID);(guildID)]` is the same function with the argument order of BibiScript (no `reason`: use `$auditLogReason`).
 
 ## Notes
 
