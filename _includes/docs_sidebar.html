@@ -32,23 +32,19 @@
       {% for cat in ordered_cats %}
         {% assign cat_docs = all_docs | where_exp: "d", "d.category == cat and d.function_name" %}
         {% if cat_docs.size > 0 %}
-          {% assign is_active_cat = false %}
-          {% for doc in cat_docs %}
-            {% if page.url == doc.url %}{% assign is_active_cat = true %}{% endif %}
-          {% endfor %}
           {% assign cat_slug = cat | slugify %}
           <div class="sidebar-cat-group">
             <button class="sidebar-cat-header flex items-center justify-between w-full px-3 py-2 rounded-lg text-sm font-semibold text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-toggle-target="cat-list-{{ cat_slug }}">
               <span>{{ cat }}</span>
-              <svg class="pxicon text-sm transition-transform duration-200 {% if is_active_cat or page.url == '/docs/' %}rotate-180{% endif %}" id="cat-list-{{ cat_slug }}-arrow" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#expand_more"></use></svg>
+              <svg class="pxicon text-sm transition-transform duration-200 " id="cat-list-{{ cat_slug }}-arrow" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#expand_more"></use></svg>
             </button>
-            <ul id="cat-list-{{ cat_slug }}" class="flex flex-col gap-1 pl-4 mt-1 {% unless is_active_cat or page.url == '/docs/' %}hidden{% endunless %}">
+            <ul id="cat-list-{{ cat_slug }}" class="flex flex-col gap-1 pl-4 mt-1 hidden">
               {% for doc in cat_docs %}
                 <li>
                   {% comment %} Label = front matter title (short name). Never derive it from the page body. {% endcomment %}
                   {% assign doc_label = doc.title | default: doc.function_name %}
                   <a href="{{ doc.url | relative_url }}"
-                     class="sidebar-item block px-3 py-2 rounded-md text-[13px] font-mono transition-all {% if page.url == doc.url %}bg-accent-deep text-primary{% else %}text-on-surface-variant hover:bg-surface-container hover:text-on-surface{% endif %}"
+                     class="sidebar-item block px-3 py-2 rounded-md text-[13px] font-mono transition-all text-on-surface-variant hover:bg-surface-container hover:text-on-surface"
                      data-search-term="{{ doc.title | downcase }} {{ doc_label | downcase }} {{ doc.description | default: '' | downcase }} {{ doc.function_name | default: '' | downcase }}">
                     <span class="flex items-center justify-between gap-2">{{ doc_label }}{% if doc.premium %}{% include premium_badge.html mini=true %}{% endif %}</span>
                   </a>
@@ -85,4 +81,4 @@
   </div>
 </div>
 
-{% include sidebar_scripts.html %}
+{% include_cached sidebar_scripts.html %}

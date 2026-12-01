@@ -13,6 +13,13 @@ document.addEventListener('DOMContentLoaded', () => {
     else link.removeAttribute('aria-current');
   });
   const activeItem = sidebar.querySelector('[aria-current="page"]');
+  // The sidebar markup is identical on every page (rendered once at build time): open the category
+  // holding the current page here, or all of them on the docs hub.
+  sidebar.querySelectorAll('ul[id^="cat-list-"]').forEach(list => {
+    if (currentPath === '/docs' || (activeItem && list.contains(activeItem))) {
+      list.classList.remove('hidden');
+    }
+  });
   if (activeItem && window.innerWidth >= 1024) {
     const scroller = sidebar.querySelector('.docs-sidebar-inner');
     if (scroller) {
