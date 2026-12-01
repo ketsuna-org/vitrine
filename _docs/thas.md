@@ -5,7 +5,7 @@ translation_key: docs
 category: "Translations"
 function_name: tHas
 syntax: $tHas[key]
-description: Tells whether a translation key exists in the bot. Not in BDFD.
+description: Tells whether a translation key exists in the bot. Not in BibiScript.
 ---
 
 # $tHas

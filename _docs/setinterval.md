@@ -17,7 +17,7 @@ $setInterval[code;(time);(name)]
 
 ## Parameters
 
-- **code** *(String, required)* — BDFD code to run later (never run now)
+- **code** *(String, required)* — BibiScript code to run later (never run now)
 - **time** *(String, optional)* — Delay: 10s, 5m, 1h or milliseconds
 - **name** *(String, optional)* — Name, to cancel it with $clearTimeout / $clearInterval
 

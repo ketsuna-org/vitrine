@@ -5,7 +5,7 @@ translation_key: docs
 category: "Database"
 function_name: dbExists
 syntax: $dbExists[collection;id]
-description: Tells whether a document exists. Not in BDFD.
+description: Tells whether a document exists. Not in BibiScript.
 ---
 
 # $dbExists

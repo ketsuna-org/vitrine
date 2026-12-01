@@ -2,12 +2,12 @@
 layout: doc
 title: $isModal[]
 translation_key: docs
-category: "Components & Interactions"
+category: "Interactions"
 function_name: isModal
 syntax: $isModal
-description: "Returns whether the context is a modal"
+description: "Returns true when the current interaction is a modal submission."
 ---
-# $isModal — Returns whether the context is a modal
+# $isModal — Is this interaction a modal submit?
 
 ## Syntax
 
@@ -15,22 +15,22 @@ description: "Returns whether the context is a modal"
 $isModal
 ```
 
+## Behavior
+
+Returns `true` when the interaction that triggered the script is a modal submission (Discord interaction type 5), `false` for any other trigger, including text commands.
+
 ## Parameters
 
 None.
 
 ## Return Value
 
-- Boolean.
-
-## Usage
-
-```
-$isModal → result
-```
+`true` or `false`.
 
 ## Example
 
 ```bdfd
-$isModal
+$if[$isModal==true]
+$description[Thanks for submitting the form.]
+$endif
 ```

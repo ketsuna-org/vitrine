@@ -4,8 +4,8 @@ title: $dbPush
 translation_key: docs
 category: "Database"
 function_name: dbPush
-syntax: $dbPush[collection;id;path;value;(maxLength)]
-description: Adds a value at the end of a list in a document, keeping only the latest ones. Not in BDFD.
+syntax: $dbPush[collection;id;path;value;(maxLength);(returnValue)]
+description: Adds a value at the end of a list in a document, keeping only the latest ones. Not in BibiScript.
 ---
 
 # $dbPush
@@ -15,7 +15,7 @@ description: Adds a value at the end of a list in a document, keeping only the l
 ## Syntax
 
 ```
-$dbPush[collection;id;path;value;(maxLength)]
+$dbPush[collection;id;path;value;(maxLength);(returnValue)]
 ```
 
 ## Parameters
@@ -27,8 +27,11 @@ $dbPush[collection;id;path;value;(maxLength)]
 | `path` | Dotted path of the list. Missing counts as an empty list. |
 | `value` | The value. Read as JSON when valid (`3`, `"text"`, `{"id":1}`), as text otherwise. |
 | `maxLength` | Optional. Keep only the latest `maxLength` items (the oldest are dropped). |
+| `returnValue` | Optional - `yes` to return the result, `no` to return nothing. Absent: a call written on its own prints nothing, a call used as a value (`$var[r;$dbSet[...]]`) returns it. Any other value raises an error. |
 
 ## Return value
+
+Used on its own in a script, the function prints nothing, so no revision or JSON leaks into the message. Used as a value of another function, or with `returnValue` set to `yes`, it returns the result below.
 
 - The new revision.
 - Empty on a handled error.

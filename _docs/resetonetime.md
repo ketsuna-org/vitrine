@@ -5,12 +5,12 @@ translation_key: docs
 category: "Cooldown"
 function_name: resetOneTime
 syntax: $resetOneTime[(user|server|global);(userID);(command)]
-description: Re-arms a $onlyOneTime so it can run again. Not in BDFD.
+description: Re-arms a $onlyOneTime so it can run again. Not in BibiScript.
 ---
 
 # $resetOneTime
 
-`$resetOneTime` **frees a claim** taken by [`$onlyOneTime`](/docs/onlyonetime/), so the script can run again. Nothing happens when the claim is already free. This function does not exist in BDFD.
+`$resetOneTime` **frees a claim** taken by [`$onlyOneTime`](/docs/onlyonetime/), so the script can run again. Nothing happens when the claim is already free. This function does not exist in BibiScript.
 
 ## Syntax
 

@@ -5,11 +5,11 @@ translation_key: docs
 category: "Flags & Debug"
 function_name: alternativeParsing
 syntax: $alternativeParsing[(value)]
-description: Accepted for compatibility with BDFD scripts; in this engine it does nothing and returns an empty string.
+description: Accepted for compatibility with BibiScript scripts; in this engine it does nothing and returns an empty string.
 ---
 # $alternativeParsing
 
-The `$alternativeParsing` function is accepted so that scripts written for BDFD still run. In this engine its handler ignores any argument and returns an empty string: it does **not** change how the code is parsed.
+The `$alternativeParsing` function is accepted so that scripts written for BibiScript still run. In this engine its handler ignores any argument and returns an empty string: it does **not** change how the code is parsed.
 
 ## Syntax
 
@@ -32,7 +32,7 @@ An empty string.
 
 ## Examples
 
-### Script ported from BDFD
+### Script ported from BibiScript
 
 ```bdfd
 $alternativeParsing

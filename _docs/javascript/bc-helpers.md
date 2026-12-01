@@ -31,6 +31,11 @@ These helpers give a JavaScript bot the same tools as the BDFD functions of the 
 | `await bc.entitlements.startsAt(skuId, target?)`, `await bc.entitlements.type(skuId, target?)` | `$entitlementStartsAt` (Unix seconds, `null` without start date or right), `$entitlementType` (Discord type number, `null` without right) |
 | `await bc.entitlements.list({ userId?, guildId?, skuId?, includeEnded? })` | the rights (`id`, `skuId`, `userId`, `guildId`, `type`, `startsAt`, `endsAt`, `deleted`, `consumed`, `active`) |
 | `await bc.entitlements.skus()`, `await bc.entitlements.skuName(skuId)` | `$skuIDs`, `$skuName` |
+| `await bc.entitlements.hasAny(skuIds, target?)`, `await bc.entitlements.hasAll(skuIds, target?)` | `$hasAnyEntitlement`, `$hasAllEntitlements`: at least one / all of these SKUs are active |
+| `await bc.entitlements.consume(skuOrEntitlementId, target?)` | `$consumeEntitlement`: marks the first active, unconsumed right as consumed (one-time purchases); `false` otherwise |
+| `bc.presence.set({ status, type?, text?, url? })` | `$setBotStatus`: changes the bot status while it runs (`online`, `idle`, `dnd`, `invisible`; type `playing`, `streaming`, `listening`, `watching`, `competing` or `custom`). Replaces the configured rotation until the bot restarts or is synced again; one change every 15 seconds at most |
+| `await bc.discord.searchMessages(guildId, text, { limit?, channelId?, authorId? })` | `$searchMessages`: `{ total, messages: [{ id, channelId, authorId, content, url }] }` (25 results at most) |
+| `await bc.discord.setVoiceStatus(channelId, status?)` | `$setVoiceStatus`: the status shown under a voice channel name; empty clears it (500 characters at most) |
 
 Scopes are `user`, `guild`, `channel`, `message`, `guildMember` and `global`. Atomic operations are atomic inside one runner process.
 

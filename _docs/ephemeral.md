@@ -3,6 +3,9 @@ layout: doc
 translation_key: docs
 description: Makes the response visible only to the user who triggered the interaction.
 category: "Components & Interactions"
+title: $ephemeral[]
+function_name: ephemeral
+syntax: '$ephemeral'
 ---
 
 # $ephemeral

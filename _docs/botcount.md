@@ -4,8 +4,8 @@ title: $botCount[]
 translation_key: docs
 category: "Entity Info"
 function_name: botCount
-syntax: $botCount[(ignored)]
-description: Returns the number of bot accounts among the members of the current Discord server.
+syntax: $botCount[(guildID)]
+description: Returns the number of bot accounts among the members of a Discord server.
 ---
 
 # $botCount[] — Number of Bots
@@ -15,14 +15,14 @@ description: Returns the number of bot accounts among the members of the current
 ## Syntax
 
 ```
-$botCount[(ignored)]
+$botCount[(guildID)]
 ```
 
 ## Parameters
 
 | Parameter | Description | Required |
 |-----------|-------------|:--------:|
-| `ignored` | The engine accepts one optional argument but ignores it: the count is always for the current server. | No |
+| `guildID` | A server the bot is in. By default the current server. For another server, the first 1000 members are read. | No |
 
 ## Return value
 

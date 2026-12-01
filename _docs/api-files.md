@@ -9,7 +9,7 @@ locale: en
 translation_key: doc-api-files
 ---
 
-Your bot can keep files (a generated image, a CSV export, a backup) with its scripts: `$fileUpload`, `$fileRead`, `$fileList`, `$fileURL` in BDFD, `bc.files` in JavaScript. The public API reaches **the same files**: what the bot writes, you can list and download, and what you upload, the bot can read. Create the key as described in the [Public API guide]({{ '/docs/public-api/' | relative_url }}).
+Your bot can keep files (a generated image, a CSV export, a backup) with its scripts: `$fileUpload`, `$fileRead`, `$fileList`, `$fileURL` in BibiScript, `bc.files` in JavaScript. The public API reaches **the same files**: what the bot writes, you can list and download, and what you upload, the bot can read. Create the key as described in the [Public API guide]({{ '/docs/public-api/' | relative_url }}).
 
 ## Scopes
 
@@ -22,7 +22,7 @@ Your bot can keep files (a generated image, a CSV export, a backup) with its scr
 
 - A file is identified by its **path**: `report.csv` or `exports/2026/report.csv`. Segments are separated by `/`, with no leading or trailing `/`, no empty segment, no `.` or `..`, no control character, 255 bytes at most.
 - Because a path contains `/`, it goes in the **`path` query parameter**, URL-encoded (`path=exports%2F2026%2Freport.csv`), never in the URL path.
-- A file is at most **25 MiB** (`413 file_too_large` beyond).
+- A file is at most one tenth of the account storage quota, between **25 MiB** and **200 MiB** (`413 file_too_large` beyond). The limit is returned as `max_file_bytes` by the file list. Discord attachments (`$fileAttach`, `bc.files.attach`) are capped at 10 MiB: `file_too_large_to_attach`.
 - Files count in the storage quota of the **account** that owns the bot, the same as the files written by scripts. A full quota answers `403 file_quota_exceeded`: uploads are refused, nothing is deleted. Replacing a file only counts the difference.
 - Files are private to the bot: a path is only visible to the bot that wrote it.
 
@@ -150,5 +150,5 @@ Good to know:
 | 403 | `missing_scope` | The key lacks `read:files` or `write:files` |
 | 403 | `file_quota_exceeded` | The account storage quota is full |
 | 404 | `file_not_found` | No file at this path |
-| 413 | `file_too_large` | More than 25 MiB |
+| 413 | `file_too_large` | More than the account limit (25 to 200 MiB) |
 | 503 | `files_unavailable` | Files are not enabled on this server |

@@ -3,6 +3,9 @@ description: Sets a cooldown on the command that is per user and shared by all s
 layout: doc
 translation_key: docs
 category: "Cooldown"
+title: $globalCooldown[]
+function_name: globalCooldown
+syntax: '$globalCooldown[duration;errorMessage]'
 ---
 
 # $globalCooldown

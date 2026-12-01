@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addCategorySelect[]
+function_name: addCategorySelect
+syntax: '$addCategorySelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID)]'
 ---
 
 # $addCategorySelect

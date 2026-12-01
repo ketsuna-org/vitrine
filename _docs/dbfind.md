@@ -5,7 +5,7 @@ translation_key: docs
 category: "Database"
 function_name: dbFind
 syntax: $dbFind[collection;field;operator;value;(sort);(limit);(cursor)]
-description: Lists the documents of a collection that match one condition, sorted and paged. Not in BDFD.
+description: Lists the documents of a collection that match one condition, sorted and paged. Not in BibiScript.
 ---
 
 # $dbFind

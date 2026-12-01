@@ -55,7 +55,7 @@ $color[#5865F2]
 
 ```bdfd
 $title[Information]
-$description[This bot was created with BDFD.]
+$description[This bot was created with BibiScript.]
 $footer[Powered by Bot Designer for Discord]
 $footerIcon[https://bdfd.com/logo.png]
 $color[#5865F2]

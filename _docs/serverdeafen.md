@@ -10,7 +10,7 @@ description: Server-deafens or undeafens a member in voice.
 
 # $serverDeafen
 
-Server-deafens or undeafens a member in voice. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching block.
+Server-deafens or undeafens a member in voice. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching block.
 
 ## Syntax
 

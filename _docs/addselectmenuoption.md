@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addSelectMenuOption[]
+function_name: addSelectMenuOption
+syntax: '$addSelectMenuOption[menuId;label;value;description;(default);(emoji);(messageID)]'
 ---
 
 # $addSelectMenuOption

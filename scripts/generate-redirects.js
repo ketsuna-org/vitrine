@@ -36,10 +36,10 @@ const JS_PLANNED_SLUGS = [
 const STATIC_REDIRECTS = [
   ['/fr/blog', '/blog/'],
   ['/fr/blog/', '/blog/'],
-  ['/fr/privacy', '/privacy-policy.html'],
-  ['/fr/privacy/', '/privacy-policy.html'],
-  ['/fr/cgv', '/terms-of-sale.html'],
-  ['/fr/cgv/', '/terms-of-sale.html'],
+  ['/fr/privacy', '/fr/politique-de-confidentialite/'],
+  ['/fr/privacy/', '/fr/politique-de-confidentialite/'],
+  ['/fr/cgv', '/fr/conditions-de-vente/'],
+  ['/fr/cgv/', '/fr/conditions-de-vente/'],
   ['/fr/guides/runner-docker-api-only', '/guides/runner-docker-api-only/'],
   ['/fr/guides/runner-docker-api-only/', '/guides/runner-docker-api-only/'],
 ];

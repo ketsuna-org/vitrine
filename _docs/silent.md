@@ -5,9 +5,9 @@ translation_key: docs
 category: "Responses"
 function_name: silent
 syntax: $silent
-description: "Sends the response without a notification."
+description: "Sends the response without a push notification or sound."
 ---
-# $silent — Sends the response without a notification.
+# $silent — Silent response
 
 ## Syntax
 
@@ -15,22 +15,21 @@ description: "Sends the response without a notification."
 $silent
 ```
 
+## Behavior
+
+Marks the response of the command as silent: the message is delivered with Discord's `SUPPRESS_NOTIFICATIONS` flag, so members are not notified by it. Place it anywhere in the script; it takes no argument and returns an empty string.
+
 ## Parameters
 
 None.
 
 ## Return Value
 
-- None.
-
-## Usage
-
-```
-$silent → result
-```
+An empty string.
 
 ## Example
 
 ```bdfd
-$sendMessage[$silent]
+$silent
+$description[This message does not ping or notify anyone.]
 ```

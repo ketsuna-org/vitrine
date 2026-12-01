@@ -72,4 +72,4 @@ $endif
 
 ## Return ID
 
-A fourth argument `yes` (or `yes` in the third place, as in BDFD) returns the ID of the sent message, so a script can edit it later with `$editMessage`. A message ID in the third place is still the message to reply to.
+A fourth argument `yes` (or `yes` in the third place, as in BibiScript) returns the ID of the sent message, so a script can edit it later with `$editMessage`. A message ID in the third place is still the message to reply to.

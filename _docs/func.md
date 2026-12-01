@@ -3,6 +3,9 @@ description: Defines a reusable user function (name and parameters) that is call
 layout: doc
 translation_key: docs
 category: "Misc"
+title: $func[]
+function_name: func
+syntax: '$func[name;param1;param2;...]'
 ---
 
 # $func

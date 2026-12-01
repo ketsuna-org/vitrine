@@ -5,7 +5,7 @@ translation_key: docs
 category: "Database"
 function_name: dbRank
 syntax: $dbRank[collection;field;id;(order)]
-description: Gives the rank of a document in a collection for a number. Not in BDFD.
+description: Gives the rank of a document in a collection for a number. Not in BibiScript.
 ---
 
 # $dbRank

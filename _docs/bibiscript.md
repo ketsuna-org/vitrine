@@ -3,7 +3,7 @@ layout: doc
 title: What is BibiScript?
 category: "Meta"
 api_type: general
-description: BibiScript is the text scripting language of Bot Creator, a native language that mixes BDFD-style functions, ForgeScript-style functions and functions of its own.
+description: BibiScript is the text scripting language of Bot Creator, a native language that mixes BibiScript-style functions, ForgeScript-style functions and functions of its own.
 permalink: /docs/bibiscript/
 locale: en
 translation_key: doc-bibiscript
@@ -24,11 +24,11 @@ BibiScript is not a copy of another language. It is a language of its own, run b
 
 | Source | What BibiScript takes from it |
 |---|---|
-| **BDFD** (Bot Designer For Discord) | The syntax `$function[arg;arg]` and the BDFD function catalog. Most BDFD scripts run unchanged. |
-| **ForgeScript** | Functions that exist in ForgeScript and not in BDFD are added natively over time, with the same idea and the same name. |
+| **BibiScript** (Bot Designer For Discord) | The syntax `$function[arg;arg]` and the BibiScript function catalog. Most BibiScript scripts run unchanged. |
+| **ForgeScript** | Functions that exist in ForgeScript and not in BibiScript are added natively over time, with the same idea and the same name. |
 | **Bot Creator itself** | Functions that exist nowhere else: database (`$db*`), modules, translations (`$t`), voice, canvas, workflows (`$callWorkflow`)... |
 
-Because the three families share one syntax, you can mix them in the same script. There is no "BDFD mode" or "Forge mode" to choose.
+Because the three families share one syntax, you can mix them in the same script. There is no "BibiScript mode" or "Forge mode" to choose.
 
 ## The three ways to write a command
 
@@ -43,7 +43,7 @@ BibiScript and JavaScript are kept at the same level: what you can do with a fun
 ## Good to know
 
 - Function names are case-insensitive; temporary variable names are case-sensitive.
-- Where Bot Creator behaves differently from BDFD, [Differences with BDFD](/docs/bdfd-differences/) lists it.
+- Where Bot Creator behaves differently from BibiScript, [Differences with BibiScript](/docs/bdfd-differences/) lists it.
 - [`$scriptLanguage`](/docs/scriptlanguage/) returns `BibiScript`.
 - The whole function list is in the [function reference](/docs/); how a script runs is in [Execution model](/docs/execution-model/).
 - You can try a script without a bot in the [playground](/playground/).

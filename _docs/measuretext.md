@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: $measureText[]
+title: "$measureText[]"
 translation_key: docs
 category: "Image & Canvas"
 function_name: measureText
-syntax: $measureText[(canvas);text;font;(property)]
-description: "Measures a text as the canvas draws it (CSS font such as "20px Geist"): returns JSON, or one metric (width, actualBoundingBoxLeft/Right/Ascent/Descent, fontBoundingBoxAscent/Descent, emHeightAscent/Descent, alphabeticBaseline). Heights are approximated from the line height."
+syntax: "$measureText[(canvas);text;font;(property)]"
+description: "Measures a text as the canvas draws it (CSS font such as \"20px Geist\"): returns JSON, or one metric (width, actualBoundingBoxLeft/Right/Ascent/Descent, fontBoundingBoxAscent/Descent, emHeightAscent/Descent, alphabeticBaseline). Heights are approximated from the line height."
 ---
 # $measureText — Measures a text as the canvas draws it (CSS font such as "20px Geist"): returns JSON, or one metric (width, actualBoundingBoxLeft/Right/Ascent/Descent, fontBoundingBoxAscent/Descent, emHeightAscent/Descent, alphabeticBaseline). Heights are approximated from the line height.
 

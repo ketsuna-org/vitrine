@@ -4,7 +4,7 @@ title: $decrement[]
 translation_key: docs
 category: "Variables"
 function_name: decrement
-syntax: $decrement[variable;(amount);(scope);(target);(guildID);(returnValue)]
+syntax: $decrement[variable;(amount);(scope);(target);(guildID)]
 description: "Subtracts from a number variable and returns the new value."
 ---
 # $decrement — Subtracts from a number variable and returns the new value
@@ -12,7 +12,7 @@ description: "Subtracts from a number variable and returns the new value."
 ## Syntax
 
 ```
-$decrement[variable;(amount);(scope);(target);(guildID);(returnValue)]
+$decrement[variable;(amount);(scope);(target);(guildID)]
 ```
 
 ## Parameters
@@ -22,7 +22,6 @@ $decrement[variable;(amount);(scope);(target);(guildID);(returnValue)]
 - **scope** *(text, optional)* — Same as `$increment`.
 - **target** *(ID, optional)* — Same as `$increment`.
 - **guildID** *(ID, optional)* — Same as `$increment`.
-- **returnValue** *(true/false, optional)* — Same as `$increment`: `false` updates the variable without returning the new value.
 
 ## Return Value
 

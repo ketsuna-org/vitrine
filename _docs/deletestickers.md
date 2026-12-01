@@ -17,8 +17,8 @@ $deleteStickers[guildID;stickers]
 
 ## Parameters
 
-- **guildID** *(id, required)* — The guild to delete stickers from
-- **stickers** *(text, required)* — The stickers to delete
+- **guildID** *(id, required)* — The guild to delete stickers from. Leave it empty for the current server
+- **stickers** *(text, required)* — The stickers to delete: an ID or a name. An unknown name is an error (`Unknown sticker <name>.`)
 
 ## Return Value
 

@@ -31,8 +31,9 @@ $log[message;level]
 - Any other level raises the error "Log level must be success, info, warning or error." and nothing is recorded.
 - Always returns an empty string, so it never adds anything to the message.
 - It does not send anything to the channel.
-- The level is only checked: the host receives the message alone and does not tell the levels apart.
-- The message is only recorded when the host that runs the script provides a log collector (the command sandbox collects the messages in its list of logs). When no collector is provided, the call does nothing.
+- On a hosted bot (managed runner), the line goes to the bot's log with the "user" audience and keeps its level: `error` and `warning` are kept, `success` and `info` are both recorded as `info`. A bot can record at most 600 lines per minute; the rest of that minute is dropped.
+- In the app's command sandbox, the messages are collected in the list of logs and the level is not kept.
+- The message is only recorded when the host that runs the script provides a log collector. When no collector is provided (for example a self-hosted runner without the Manager), the call does nothing.
 
 ## Examples
 
@@ -52,4 +53,4 @@ $log[Payment refused for $authorID;error]
 ## Notes
 
 - There is no logarithm function: `$calculate[]` does not support `log`, `ln` or `log10` either.
-- See also `$logQuota` for the remaining log quota.
+- `$logQuota` exists only for compatibility with the original BibiScript: it always returns a positive value (1000), so quota checks written for the original BibiScript keep working, and it does not count the lines you record.

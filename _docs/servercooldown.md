@@ -3,6 +3,9 @@ description: Sets a per-server cooldown for a command.
 layout: doc
 translation_key: docs
 category: "Cooldown"
+title: $serverCooldown[]
+function_name: serverCooldown
+syntax: '$serverCooldown[duration;errorMessage]'
 ---
 
 # $serverCooldown

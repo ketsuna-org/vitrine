@@ -7,6 +7,10 @@
   "min": 1,
   "max": 2
  },
+ "activethreads": {
+  "min": 0,
+  "max": 3
+ },
  "addactionrow": {
   "min": 0,
   "max": 2
@@ -15,9 +19,25 @@
   "min": 3,
   "max": 4
  },
+ "addappemoji": {
+  "min": 2,
+  "max": 3
+ },
  "addapplicationemoji": {
   "min": 2,
   "max": 3
+ },
+ "addattachment": {
+  "min": 1,
+  "max": 2
+ },
+ "addautomodaction": {
+  "min": 1,
+  "max": 4
+ },
+ "addautomodkeyword": {
+  "min": 1,
+  "max": 1
  },
  "addbutton": {
   "min": 4,
@@ -105,13 +125,21 @@
  },
  "addfile": {
   "min": 1,
-  "max": 2
+  "max": 3
  },
  "addfileupload": {
   "min": 1,
   "max": 4
  },
+ "addforumtag": {
+  "min": 2,
+  "max": 6
+ },
  "addframe": {
+  "min": 2,
+  "max": 4
+ },
+ "addimageupload": {
   "min": 2,
   "max": 4
  },
@@ -147,6 +175,10 @@
   "min": 3,
   "max": null
  },
+ "addmessagesticker": {
+  "min": 1,
+  "max": 1
+ },
  "addmodalcheckbox": {
   "min": 3,
   "max": 4
@@ -178,6 +210,10 @@
  "addoption": {
   "min": 3,
   "max": 5
+ },
+ "addpollanswer": {
+  "min": 1,
+  "max": 2
  },
  "addposttags": {
   "min": 2,
@@ -219,6 +255,10 @@
   "min": 2,
   "max": 6
  },
+ "addselectdefaultvalue": {
+  "min": 2,
+  "max": 3
+ },
  "addselectmenuoption": {
   "min": 4,
   "max": 7
@@ -226,6 +266,10 @@
  "addseparator": {
   "min": 0,
   "max": 3
+ },
+ "addsoundboardsound": {
+  "min": 3,
+  "max": 6
  },
  "addsticker": {
   "min": 3,
@@ -379,6 +423,10 @@
   "min": 2,
   "max": 12
  },
+ "appemoji": {
+  "min": 0,
+  "max": 2
+ },
  "appendoptionsuggestion": {
   "min": 2,
   "max": 2
@@ -414,6 +462,10 @@
  "arc": {
   "min": 5,
   "max": 7
+ },
+ "archivedthreads": {
+  "min": 1,
+  "max": 5
  },
  "arcto": {
   "min": 5,
@@ -595,6 +647,10 @@
   "min": 2,
   "max": 4
  },
+ "auditlog": {
+  "min": 3,
+  "max": 6
+ },
  "auditlogreason": {
   "min": 0,
   "max": 1
@@ -743,6 +799,10 @@
   "min": 0,
   "max": 0
  },
+ "automodexempt": {
+  "min": 1,
+  "max": 2
+ },
  "automodmatchedcontent": {
   "min": 0,
   "max": 0
@@ -752,6 +812,10 @@
   "max": 0
  },
  "automodruleid": {
+  "min": 0,
+  "max": 0
+ },
+ "automodrules": {
   "min": 0,
   "max": 0
  },
@@ -781,7 +845,7 @@
  },
  "banid": {
   "min": 0,
-  "max": 2
+  "max": 3
  },
  "bar": {
   "min": 2,
@@ -954,6 +1018,10 @@
  "break": {
   "min": 0,
   "max": 0
+ },
+ "bulkban": {
+  "min": 1,
+  "max": 4
  },
  "bytecount": {
   "min": 1,
@@ -1135,6 +1203,10 @@
   "min": 0,
   "max": 1
  },
+ "channeldata": {
+  "min": 0,
+  "max": 2
+ },
  "channelexists": {
   "min": 1,
   "max": 1
@@ -1170,6 +1242,10 @@
  "channelids": {
   "min": 0,
   "max": 1
+ },
+ "channelinvites": {
+  "min": 1,
+  "max": 3
  },
  "channelischildrenof": {
   "min": 2,
@@ -1210,6 +1286,10 @@
  "channelpermissionsof": {
   "min": 3,
   "max": 4
+ },
+ "channelperms": {
+  "min": 1,
+  "max": 3
  },
  "channelpinnedmessages": {
   "min": 0,
@@ -1256,6 +1336,10 @@
   "max": 2
  },
  "channelvoiceregion": {
+  "min": 0,
+  "max": 1
+ },
+ "channelwebhooks": {
   "min": 0,
   "max": 1
  },
@@ -1446,6 +1530,10 @@
  "compositeoperation": {
   "min": 0,
   "max": 2
+ },
+ "consumeentitlement": {
+  "min": 1,
+  "max": 1
  },
  "containsall": {
   "min": 2,
@@ -1743,6 +1831,10 @@
   "min": 2,
   "max": 2
  },
+ "deleteappemoji": {
+  "min": 1,
+  "max": 25
+ },
  "deleteapplicationemojis": {
   "min": 1,
   "max": 50
@@ -1803,6 +1895,14 @@
   "min": 1,
   "max": 2
  },
+ "deletefollowup": {
+  "min": 1,
+  "max": 1
+ },
+ "deleteforumtag": {
+  "min": 2,
+  "max": 25
+ },
  "deleteforumtags": {
   "min": 2,
   "max": 25
@@ -1827,6 +1927,10 @@
   "min": 1,
   "max": 2
  },
+ "deleteintegration": {
+  "min": 1,
+  "max": 3
+ },
  "deleteinvite": {
   "min": 1,
   "max": 2
@@ -1834,6 +1938,10 @@
  "deletemessage": {
   "min": 2,
   "max": 3
+ },
+ "deletemessages": {
+  "min": 2,
+  "max": 4
  },
  "deletequeue": {
   "min": 0,
@@ -1848,6 +1956,10 @@
   "max": 2
  },
  "deletesound": {
+  "min": 1,
+  "max": 2
+ },
+ "deletesoundboardsound": {
   "min": 1,
   "max": 2
  },
@@ -2031,6 +2143,10 @@
   "min": 1,
   "max": 5
  },
+ "editfollowup": {
+  "min": 2,
+  "max": 2
+ },
  "editforumtag": {
   "min": 2,
   "max": 5
@@ -2183,6 +2299,10 @@
   "min": 1,
   "max": 1
  },
+ "emojidata": {
+  "min": 1,
+  "max": 3
+ },
  "emojiexists": {
   "min": 1,
   "max": 1
@@ -2208,6 +2328,10 @@
   "max": 1
  },
  "emojiroles": {
+  "min": 1,
+  "max": 2
+ },
+ "emojisfrommessage": {
   "min": 1,
   "max": 2
  },
@@ -2274,6 +2398,10 @@
  "endsection": {
   "min": 0,
   "max": 0
+ },
+ "endstage": {
+  "min": 1,
+  "max": 1
  },
  "endswith": {
   "min": 3,
@@ -2363,6 +2491,14 @@
   "min": 1,
   "max": 1
  },
+ "eventdata": {
+  "min": 1,
+  "max": 3
+ },
+ "eventusers": {
+  "min": 1,
+  "max": 4
+ },
  "executiontime": {
   "min": 0,
   "max": 0
@@ -2431,6 +2567,10 @@
   "min": 1,
   "max": 2
  },
+ "filecount": {
+  "min": 0,
+  "max": 1
+ },
  "filedelete": {
   "min": 1,
   "max": 1
@@ -2446,6 +2586,10 @@
  "fileread": {
   "min": 1,
   "max": 2
+ },
+ "filesaveurl": {
+  "min": 2,
+  "max": 3
  },
  "fileupload": {
   "min": 2,
@@ -2491,6 +2635,10 @@
   "min": 2,
   "max": 5
  },
+ "findnumbers": {
+  "min": 1,
+  "max": 2
+ },
  "findrole": {
   "min": 1,
   "max": 1
@@ -2522,6 +2670,10 @@
  "followchannel": {
   "min": 2,
   "max": 3
+ },
+ "followup": {
+  "min": 1,
+  "max": 2
  },
  "fontfamilies": {
   "min": 0,
@@ -2795,6 +2947,10 @@
   "min": 3,
   "max": 4
  },
+ "getmessages": {
+  "min": 1,
+  "max": 6
+ },
  "getmessagevar": {
   "min": 1,
   "max": 2
@@ -2809,7 +2965,7 @@
  },
  "getreactions": {
   "min": 4,
-  "max": 4
+  "max": 5
  },
  "getrole": {
   "min": 0,
@@ -3050,6 +3206,10 @@
  "guildboostroleid": {
   "min": 0,
   "max": 1
+ },
+ "guildbotids": {
+  "min": 0,
+  "max": 2
  },
  "guildchannelids": {
   "min": 0,
@@ -3523,13 +3683,25 @@
   "min": 1,
   "max": 1
  },
+ "inputvalues": {
+  "min": 1,
+  "max": 2
+ },
  "inrange": {
   "min": 3,
+  "max": 3
+ },
+ "integrations": {
+  "min": 0,
   "max": 3
  },
  "interactioncontext": {
   "min": 0,
   "max": 0
+ },
+ "interactiondata": {
+  "min": 0,
+  "max": 1
  },
  "interactiondelete": {
   "min": 0,
@@ -3558,6 +3730,14 @@
  "inttohex": {
   "min": 1,
   "max": 1
+ },
+ "inviteinfo": {
+  "min": 1,
+  "max": 2
+ },
+ "invitetospeak": {
+  "min": 1,
+  "max": 3
  },
  "isactivitycommand": {
   "min": 0,
@@ -3819,6 +3999,10 @@
   "min": 1,
   "max": 1
  },
+ "jointhread": {
+  "min": 1,
+  "max": 1
+ },
  "joinvoice": {
   "min": 0,
   "max": 1
@@ -3986,6 +4170,10 @@
  "lcm": {
   "min": 2,
   "max": null
+ },
+ "leavethread": {
+  "min": 1,
+  "max": 1
  },
  "leavevoice": {
   "min": 0,
@@ -4267,6 +4455,10 @@
   "min": 0,
   "max": 3
  },
+ "memberdata": {
+  "min": 0,
+  "max": 3
+ },
  "memberdisplaycolor": {
   "min": 0,
   "max": 2
@@ -4379,6 +4571,10 @@
   "min": 2,
   "max": 3
  },
+ "messagedata": {
+  "min": 2,
+  "max": 3
+ },
  "messageeditedtimestamp": {
   "min": 2,
   "max": 2
@@ -4455,6 +4651,10 @@
   "min": 2,
   "max": 2
  },
+ "modifybotmember": {
+  "min": 0,
+  "max": 6
+ },
  "modifychannel": {
   "min": 1,
   "max": 7
@@ -4462,6 +4662,22 @@
  "modifychannelperms": {
   "min": 3,
   "max": null
+ },
+ "modifyemoji": {
+  "min": 2,
+  "max": 3
+ },
+ "modifyevent": {
+  "min": 3,
+  "max": 4
+ },
+ "modifyforum": {
+  "min": 1,
+  "max": 9
+ },
+ "modifyonboarding": {
+  "min": 0,
+  "max": 6
  },
  "modifyposttags": {
   "min": 2,
@@ -4474,6 +4690,22 @@
  "modifyroleperms": {
   "min": 2,
   "max": null
+ },
+ "modifyserver": {
+  "min": 2,
+  "max": 3
+ },
+ "modifysticker": {
+  "min": 4,
+  "max": 5
+ },
+ "modifyvoicechannel": {
+  "min": 1,
+  "max": 7
+ },
+ "modifywelcomescreen": {
+  "min": 0,
+  "max": 5
  },
  "modulecount": {
   "min": 0,
@@ -4597,6 +4829,10 @@
  },
  "newneuquant": {
   "min": 4,
+  "max": 4
+ },
+ "newpoll": {
+  "min": 2,
   "max": 4
  },
  "newradialgradient": {
@@ -4743,6 +4979,10 @@
   "min": 1,
   "max": 2
  },
+ "onboarding": {
+  "min": 0,
+  "max": 2
+ },
  "oneof": {
   "min": 2,
   "max": null
@@ -4871,6 +5111,14 @@
   "min": 1,
   "max": 1
  },
+ "pausedms": {
+  "min": 1,
+  "max": 2
+ },
+ "pauseinvites": {
+  "min": 2,
+  "max": 2
+ },
  "pausemusic": {
   "min": 0,
   "max": 0
@@ -4894,6 +5142,10 @@
  "pinmessage": {
   "min": 0,
   "max": 3
+ },
+ "pinnedmessages": {
+  "min": 1,
+  "max": 2
  },
  "placeimagearea": {
   "min": 8,
@@ -4963,6 +5215,14 @@
   "min": 0,
   "max": 1
  },
+ "pollresult": {
+  "min": 3,
+  "max": 3
+ },
+ "pollvoters": {
+  "min": 3,
+  "max": 5
+ },
  "pow": {
   "min": 2,
   "max": 2
@@ -4978,6 +5238,14 @@
  "progressbar": {
   "min": 2,
   "max": 5
+ },
+ "prune": {
+  "min": 0,
+  "max": 5
+ },
+ "prunecount": {
+  "min": 0,
+  "max": 3
  },
  "publishmessage": {
   "min": 2,
@@ -5183,6 +5451,10 @@
   "min": 1,
   "max": 1
  },
+ "removeuserreaction": {
+  "min": 4,
+  "max": 4
+ },
  "repeatmessage": {
   "min": 2,
   "max": 2
@@ -5315,6 +5587,10 @@
   "min": 2,
   "max": 2
  },
+ "roledata": {
+  "min": 1,
+  "max": 3
+ },
  "roleeditable": {
   "min": 2,
   "max": 2
@@ -5327,6 +5603,10 @@
   "min": 2,
   "max": 3
  },
+ "rolegradient": {
+  "min": 2,
+  "max": 5
+ },
  "rolegrant": {
   "min": 2,
   "max": null
@@ -5338,6 +5618,10 @@
  "rolehasperms": {
   "min": 3,
   "max": 40
+ },
+ "roleicon": {
+  "min": 1,
+  "max": 3
  },
  "roleid": {
   "min": 1,
@@ -5407,6 +5691,10 @@
   "min": 0,
   "max": 1
  },
+ "saveuploadedimage": {
+  "min": 1,
+  "max": 2
+ },
  "scale": {
   "min": 2,
   "max": 3
@@ -5418,6 +5706,14 @@
  "scriptlanguage": {
   "min": 0,
   "max": 0
+ },
+ "searchmembers": {
+  "min": 2,
+  "max": 5
+ },
+ "searchmessages": {
+  "min": 2,
+  "max": 7
  },
  "searchmusic": {
   "min": 1,
@@ -5487,6 +5783,10 @@
   "min": 0,
   "max": 0
  },
+ "serverdata": {
+  "min": 0,
+  "max": 2
+ },
  "serverdeafen": {
   "min": 1,
   "max": 3
@@ -5498,6 +5798,10 @@
  "serveremojis": {
   "min": 2,
   "max": 2
+ },
+ "serverevents": {
+  "min": 0,
+  "max": 0
  },
  "serverexists": {
   "min": 1,
@@ -5522,6 +5826,10 @@
  "serverinfo": {
   "min": 0,
   "max": 2
+ },
+ "serverinvites": {
+  "min": 0,
+  "max": 3
  },
  "serverleaderboard": {
   "min": 1,
@@ -5558,6 +5866,10 @@
  "serversplash": {
   "min": 0,
   "max": 1
+ },
+ "serverstickers": {
+  "min": 0,
+  "max": 0
  },
  "servervanityurl": {
   "min": 0,
@@ -5638,6 +5950,10 @@
  "setbotname": {
   "min": 1,
   "max": 1
+ },
+ "setbotstatus": {
+  "min": 1,
+  "max": 4
  },
  "setbottags": {
   "min": 1,
@@ -5783,6 +6099,10 @@
   "min": 1,
   "max": 1
  },
+ "setmemberflags": {
+  "min": 2,
+  "max": 4
+ },
  "setmembervar": {
   "min": 2,
   "max": 4
@@ -5833,6 +6153,10 @@
  },
  "setroleicon": {
   "min": 1,
+  "max": 3
+ },
+ "setroleposition": {
+  "min": 3,
   "max": 3
  },
  "setrolevar": {
@@ -5902,6 +6226,10 @@
  "setvoiceregion": {
   "min": 1,
   "max": 3
+ },
+ "setvoicestatus": {
+  "min": 1,
+  "max": 2
  },
  "setvoiceundeaf": {
   "min": 2,
@@ -5999,6 +6327,10 @@
   "min": 1,
   "max": 1
  },
+ "skus": {
+  "min": 0,
+  "max": 1
+ },
  "slashcommandscount": {
   "min": 0,
   "max": 0
@@ -6026,6 +6358,10 @@
  "soundavailable": {
   "min": 2,
   "max": 2
+ },
+ "soundboardsounds": {
+  "min": 1,
+  "max": 3
  },
  "soundcreatedat": {
   "min": 2,
@@ -6075,13 +6411,25 @@
   "min": 1,
   "max": 1
  },
+ "stagetopic": {
+  "min": 1,
+  "max": 2
+ },
+ "startforumpost": {
+  "min": 3,
+  "max": 7
+ },
+ "startstage": {
+  "min": 2,
+  "max": 5
+ },
  "startswith": {
   "min": 3,
   "max": null
  },
  "startthread": {
   "min": 3,
-  "max": 6
+  "max": 7
  },
  "starttyping": {
   "min": 0,
@@ -6110,6 +6458,10 @@
  "stickercreatedat": {
   "min": 1,
   "max": 1
+ },
+ "stickerdata": {
+  "min": 1,
+  "max": 2
  },
  "stickerdescription": {
   "min": 1,
@@ -6278,6 +6630,10 @@
  "threadislocked": {
   "min": 0,
   "max": 1
+ },
+ "threadmembers": {
+  "min": 1,
+  "max": 2
  },
  "threadmessagecount": {
   "min": 0,
@@ -6511,9 +6867,17 @@
   "min": 0,
   "max": 3
  },
+ "userdata": {
+  "min": 0,
+  "max": 2
+ },
  "userdefaultavatar": {
   "min": 0,
   "max": 1
+ },
+ "userentitlements": {
+  "min": 0,
+  "max": 4
  },
  "userexists": {
   "min": 1,
@@ -6623,6 +6987,10 @@
   "min": 1,
   "max": 1
  },
+ "voicechannelid": {
+  "min": 2,
+  "max": 2
+ },
  "voiceid": {
   "min": 0,
   "max": 2
@@ -6631,9 +6999,17 @@
   "min": 2,
   "max": 3
  },
+ "voicemembers": {
+  "min": 0,
+  "max": 2
+ },
  "voicemove": {
   "min": 2,
   "max": 4
+ },
+ "voiceusercount": {
+  "min": 0,
+  "max": 1
  },
  "voiceuserlimit": {
   "min": 0,
@@ -6687,6 +7063,10 @@
   "min": 1,
   "max": 1
  },
+ "webhookdeletemessage": {
+  "min": 2,
+  "max": 3
+ },
  "webhookdescription": {
   "min": 2,
   "max": 2
@@ -6707,13 +7087,17 @@
   "min": 1,
   "max": 1
  },
+ "webhookmodify": {
+  "min": 3,
+  "max": 4
+ },
  "webhookquick": {
   "min": 2,
   "max": 2
  },
  "webhooksend": {
   "min": 1,
-  "max": 13
+  "max": 16
  },
  "webhooktitle": {
   "min": 2,
@@ -6730,6 +7114,10 @@
  "weightedchoice": {
   "min": 2,
   "max": 3
+ },
+ "welcomescreen": {
+  "min": 0,
+  "max": 2
  },
  "wordcount": {
   "min": 1,

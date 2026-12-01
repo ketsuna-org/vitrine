@@ -5,7 +5,7 @@ translation_key: docs
 category: "Database"
 function_name: dbGet
 syntax: $dbGet[collection;id;(path);(default)]
-description: Reads a document or one value of it from a collection. Not in BDFD.
+description: Reads a document or one value of it from a collection. Not in BibiScript.
 ---
 
 # $dbGet

@@ -5,12 +5,12 @@ translation_key: docs
 category: "Variables"
 function_name: resetGlobalUserVar
 syntax: $resetGlobalUserVar[name] or $resetGlobalUserVar[name;User ID]
-description: Resets the value of a global-user variable to its declared default, for every user or for one user. Bot Creator extension, not an official BDFD function.
+description: Resets the value of a global-user variable to its declared default, for every user or for one user. Bot Creator extension, not an official BibiScript function.
 api_type: bdfd
 status: extension
 ---
 
-**Bot Creator extension, not an official BDFD function.**
+**Bot Creator extension, not an official BibiScript function.**
 
 Resets the value of a variable in global-user storage (`user`) to its declared default. It never changes server-member storage (`guildMember`).
 

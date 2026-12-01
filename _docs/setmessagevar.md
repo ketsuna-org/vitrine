@@ -7,7 +7,7 @@ function_name: setMessageVar
 syntax: $setMessageVar[name;value] or $setMessageVar[name;value;Message ID]
 description: Stores a value into a message-scoped variable. Writes to the current message's variable, or to a specific message when a Message ID is provided.
 ---
-$setMessageVar stores a value persistently in the BDFD database under a message-scoped variable. The variable value is tied directly to a specific Discord message.
+$setMessageVar stores a value persistently in the BibiScript database under a message-scoped variable. The variable value is tied directly to a specific Discord message.
 
 When called with two arguments (`name` and `value`), it sets the variable for the message that triggered the current command or event. When a Message ID is provided, the variable is set for the specified message; an empty Message ID counts as omitted. If there is no current message ID, the error `Missing context for message variables.` is raised. The function takes 2 or 3 arguments.
 

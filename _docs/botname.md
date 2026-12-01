@@ -63,7 +63,7 @@ $color[#57F287]
 ### Introduction
 
 ```bdfd
-$sendMessage[Hello! I am $botName, a versatile bot created with BDFD. 💪]
+$sendMessage[Hello! I am $botName, a versatile bot created with BibiScript. 💪]
 ```
 
 ## Notes

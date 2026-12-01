@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Misc"
+title: $funcArg[]
+function_name: funcArg
+syntax: '$funcArg[paramName]'
 ---
 
 # $funcArg

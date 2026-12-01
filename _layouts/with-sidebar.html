@@ -34,7 +34,7 @@
             {% elsif page.api_type == 'javascript' or page.sidebar_context == 'javascript' %}
               {% include js_api_sidebar.html %}
             {% else %}
-              {% include docs_sidebar.html %}
+              {% include_cached docs_sidebar.html %}
             {% endif %}
           </div>
         </div>

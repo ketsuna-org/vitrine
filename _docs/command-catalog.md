@@ -30,7 +30,7 @@ Each command has its own plan. A command that depends on a Premium feature, such
 
 Every command in the catalog has been tested before it is published: its script is validated, then it is run for real on a test server of the team, with a text command on a live bot. A command that fails its test is removed from the catalog until it is fixed. The badge **Tested by the team** shows on each card.
 
-Commands are written in BDFD script. Once added, you can edit them like any other command.
+Commands are written in BibiScript script. Once added, you can edit them like any other command.
 
 ## Community commands are closed
 

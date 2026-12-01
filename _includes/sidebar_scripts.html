@@ -2,6 +2,18 @@
 document.addEventListener('DOMContentLoaded', () => {
   const sidebar = document.getElementById('docs-sidebar');
   if (!sidebar) return;
+  // The function list is not part of each page: it is one shared file fetched once (and cached by the browser).
+  const slot = sidebar.querySelector('[data-sidebar-fragment]');
+  if (slot) {
+    fetch(slot.dataset.sidebarFragment, { credentials: 'same-origin' })
+      .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.text(); })
+      .then(html => { slot.innerHTML = html; initSidebar(sidebar); })
+      .catch(() => { initSidebar(sidebar); });
+  } else {
+    initSidebar(sidebar);
+  }
+});
+function initSidebar(sidebar) {
   const currentPath = window.location.pathname.replace(/\/$/, '') || '/';
   sidebar.querySelectorAll('a[href]').forEach(link => {
     const path = new URL(link.href, window.location.origin).pathname.replace(/\/$/, '') || '/';
@@ -13,6 +25,13 @@ document.addEventListener('DOMContentLoaded', () => {
     else link.removeAttribute('aria-current');
   });
   const activeItem = sidebar.querySelector('[aria-current="page"]');
+  // The sidebar markup is identical on every page (rendered once at build time): open the category
+  // holding the current page here, or all of them on the docs hub.
+  sidebar.querySelectorAll('ul[id^="cat-list-"]').forEach(list => {
+    if (currentPath === '/docs' || (activeItem && list.contains(activeItem))) {
+      list.classList.remove('hidden');
+    }
+  });
   if (activeItem && window.innerWidth >= 1024) {
     const scroller = sidebar.querySelector('.docs-sidebar-inner');
     if (scroller) {
@@ -41,5 +60,5 @@ document.addEventListener('DOMContentLoaded', () => {
     setGroup(button, !list.classList.contains('hidden'));
     button.addEventListener('click', () => setGroup(button, list.classList.contains('hidden')));
   });
-});
+}
 </script>

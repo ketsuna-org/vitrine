@@ -60,4 +60,4 @@ The server compiles the workflow: errors answer `422 validation_failed` and noth
 
 `DELETE /workflows/{name}` · scope `write:workflows`
 
-Archives the workflow: it is removed from the running bot and its last content is kept, so it can be restored.
+Archives the workflow: it is removed from the running bot and its last content is kept 30 days. The owner can restore it from the Trash of the Workflows screen in the app or the Studio.

@@ -7,7 +7,7 @@ function_name: setServerVar
 syntax: $setServerVar[name;value] or $setServerVar[name;value;Guild ID]
 description: "Stores a value into a guild-scoped variable. Alias: $setGuildVar. Writes to the current server's variable, or to a specific server when a Guild ID is provided."
 ---
-$setServerVar stores a value persistently in the BDFD database under a guild-scoped variable. The variable value is shared by all members within that server context. $setGuildVar is an exact alias and can be used interchangeably.
+$setServerVar stores a value persistently in the BibiScript database under a guild-scoped variable. The variable value is shared by all members within that server context. $setGuildVar is an exact alias and can be used interchangeably.
 
 When called with two arguments (`name` and `value`), it sets the variable for the current guild (`((guild.id))`). When a Guild ID is provided, the variable is set for the specified server; an empty Guild ID counts as omitted. If there is no current server, the error `Missing context for guild variables.` is raised. The function takes 2 or 3 arguments.
 

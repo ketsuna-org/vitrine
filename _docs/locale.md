@@ -5,7 +5,7 @@ translation_key: docs
 category: "Translations"
 function_name: locale
 syntax: $locale
-description: Returns the Discord language of the person who ran the interaction. Not in BDFD.
+description: Returns the Discord language of the person who ran the interaction. Not in BibiScript.
 ---
 
 # $locale

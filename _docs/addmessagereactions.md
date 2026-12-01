@@ -24,7 +24,7 @@ $addMessageReactions[channelID;messageID;emoji1;emoji2;...]
 |---|---|
 | `channelID` | Required. The ID of the channel containing the target message (digits only, otherwise the error "Invalid Discord ID."). |
 | `messageID` | Required. The ID of the message to add the reactions to (digits only). |
-| `emoji1;emoji2;...` | Required, at least one. Emojis to add, separated by `;`. A Unicode emoji, a custom emoji `<:name:ID>` / `<a:name:ID>`, a numeric emoji ID, or a BDFD alias such as `:name:`. An empty argument or plain ASCII text is an error. |
+| `emoji1;emoji2;...` | Required, at least one. Emojis to add, separated by `;`. A Unicode emoji, a custom emoji `<:name:ID>` / `<a:name:ID>`, a numeric emoji ID, or a BibiScript alias such as `:name:`. An empty argument or plain ASCII text is an error. |
 
 ## Return value
 

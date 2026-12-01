@@ -5,14 +5,14 @@ translation_key: docs
 category: "Moderation"
 function_name: getRoleIcon
 syntax: $getRoleIcon[roleID;(size);(format)]
-description: Gets the icon of a role, as an image URL or a Unicode emoji. Empty when the role has no icon. Bot Creator function, not in BDFD.
+description: Gets the icon of a role, as an image URL or a Unicode emoji. Empty when the role has no icon. Bot Creator function, not in BibiScript.
 ---
 
 # $getRoleIcon
 
 The `$getRoleIcon` function **returns the icon of a role**: the URL of its image, or the emoji when the icon is a Unicode emoji. A role without an icon returns an empty string, so the result is safe to test with `$if[$getRoleIcon[...]!=]`.
 
-This function does not exist in BDFD: it is specific to Bot Creator.
+This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

@@ -1,7 +1,11 @@
 ---
 layout: doc
+title: $allowMention[]
 translation_key: docs
 category: "Embed & Message"
+function_name: allowMention
+syntax: $allowMention
+description: "Accepted for compatibility. In the engine it does nothing."
 ---
 
 # $allowMention

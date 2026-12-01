@@ -3,6 +3,9 @@ layout: doc
 translation_key: docs
 description: Adds a string select dropdown menu to a message.
 category: "Components & Interactions"
+title: $addStringSelect[]
+function_name: addStringSelect
+syntax: '$addStringSelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID)]'
 ---
 
 # $addStringSelect

@@ -5,7 +5,7 @@ translation_key: docs
 category: "Translations"
 function_name: t
 syntax: $t[key;(arguments...)]
-description: Returns a translated text of the bot, in the language of the person or of the server. Not in BDFD.
+description: Returns a translated text of the bot, in the language of the person or of the server. Not in BibiScript.
 ---
 
 # $t

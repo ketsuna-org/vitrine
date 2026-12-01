@@ -5,9 +5,9 @@ translation_key: docs
 category: "Music"
 function_name: playNext
 syntax: $playNext
-description: "Plays the next track of the queue."
+description: "Moves on to the next track in the queue (same as $skipMusic)."
 ---
-# $playNext — Plays the next track of the queue.
+# $playNext — Moves on to the next track in the queue
 
 ## Syntax
 
@@ -15,22 +15,21 @@ description: "Plays the next track of the queue."
 $playNext
 ```
 
+## Behavior
+
+Skips the current track so the next one in the queue starts. It is implemented as a call to [$skipMusic](/docs/skipmusic/) and returns an empty string. It needs an active Lavalink player in the server.
+
 ## Parameters
 
 None.
 
 ## Return Value
 
-- None.
-
-## Usage
-
-```
-$playNext → result
-```
+An empty string.
 
 ## Example
 
 ```bdfd
-$sendMessage[$playNext]
+$playNext
+$description[Playing the next track.]
 ```

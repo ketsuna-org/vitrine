@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $newSelectMenu[]
+function_name: newSelectMenu
+syntax: '$newSelectMenu[customId;minValues;maxValues;(placeholder);(messageID)]'
 ---
 
 # $newSelectMenu

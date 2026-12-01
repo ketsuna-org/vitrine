@@ -9,7 +9,7 @@ description: Repeats a block as long as a condition is true. The condition is ch
 ---
 # $while / $endWhile — While Loop
 
-`$while[condition]` repeats the block up to `$endWhile` for as long as the condition is true. Like `$if` and `$for`, it is a **structural token** handled by the BDFD parser.
+`$while[condition]` repeats the block up to `$endWhile` for as long as the condition is true. Like `$if` and `$for`, it is a **structural token** handled by the BibiScript parser.
 
 ## Syntax
 

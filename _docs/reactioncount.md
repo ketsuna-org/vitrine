@@ -5,12 +5,12 @@ translation_key: docs
 category: "Moderation"
 function_name: reactionCount
 syntax: $reactionCount[channelID;messageID;emoji;(type)]
-description: Returns how many reactions a message has for an emoji, normal, super or both, without listing the users. Bot Creator function, not in BDFD.
+description: Returns how many reactions a message has for an emoji, normal, super or both, without listing the users. Bot Creator function, not in BibiScript.
 ---
 
 # $reactionCount
 
-The function `$reactionCount` **returns the number of reactions** a message has for one emoji. It reads the count Discord keeps on the message, so it does not list the users like `$getReactions` does. This function does not exist in BDFD: it is specific to Bot Creator.
+The function `$reactionCount` **returns the number of reactions** a message has for one emoji. It reads the count Discord keeps on the message, so it does not list the users like `$getReactions` does. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

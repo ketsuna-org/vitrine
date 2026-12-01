@@ -51,7 +51,7 @@ $title[🤖 My Bot]
 $description[Thank you for using me!]
 $addField[Servers;$serverCount;yes]
 $addField[Latency;$ping ms;yes]
-$footer[Developed with BDFD]
+$footer[Developed with BibiScript]
 $color[#2ECC71]
 ```
 

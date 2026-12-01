@@ -16,7 +16,7 @@ Placeholders let you insert dynamic values into messages, embeds, and action
 parameters. They are resolved at runtime — when your bot actually runs the
 command or workflow.
 
-> **Not for BDFD script text.** The resolver is not applied to the text of a native BDFD script: `Hi ((date))` run as a BDFD script is returned unchanged. Placeholders work in the structured fields listed under "Where placeholders work". Inside a BDFD script use the `$functions` instead.
+> **Not for BibiScript script text.** The resolver is not applied to the text of a native BibiScript script: `Hi ((date))` run as a BibiScript script is returned unchanged. Placeholders work in the structured fields listed under "Where placeholders work". Inside a BibiScript script use the `$functions` instead.
 
 ## Basic syntax
 

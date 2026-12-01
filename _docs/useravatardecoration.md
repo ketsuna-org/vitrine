@@ -5,12 +5,12 @@ translation_key: docs
 category: "Entity Info"
 function_name: userAvatarDecoration
 syntax: $userAvatarDecoration[userID;(format)]
-description: Returns the URL of the avatar decoration of a user, or an empty string if they have none. Bot Creator function, not in BDFD.
+description: Returns the URL of the avatar decoration of a user, or an empty string if they have none. Bot Creator function, not in BibiScript.
 ---
 
 # $userAvatarDecoration
 
-The `$userAvatarDecoration` function returns the **URL of the avatar decoration** (the frame drawn around the avatar) of a user. It is ready to use: no need to build the CDN URL from a hash. This function does not exist in BDFD: it is specific to Bot Creator.
+The `$userAvatarDecoration` function returns the **URL of the avatar decoration** (the frame drawn around the avatar) of a user. It is ready to use: no need to build the CDN URL from a hash. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

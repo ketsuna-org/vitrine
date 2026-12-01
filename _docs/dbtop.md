@@ -1,11 +1,11 @@
 ---
 layout: doc
-title: $dbTop
+title: "$dbTop"
 translation_key: docs
 category: "Database"
 function_name: dbTop
-syntax: $dbTop[collection;field;count;(order)]
-description: Returns the first documents of a collection ordered by a number: a leaderboard. Not in BDFD.
+syntax: "$dbTop[collection;field;count;(order)]"
+description: "Returns the first documents of a collection ordered by a number: a leaderboard. Not in BibiScript."
 ---
 
 # $dbTop

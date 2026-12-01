@@ -76,7 +76,7 @@ The same permissions can be written in one argument: `$modifyChannelPerms[$chann
 
 ## Notes
 
-- `$editChannelPerms` is the current form: one permission per argument, the target before the permissions, and an empty target meaning @everyone. `$modifyChannelPerms` is kept for BDFD compatibility.
+- `$editChannelPerms` is the current form: one permission per argument, the target before the permissions, and an empty target meaning @everyone. `$modifyChannelPerms` is kept for BibiScript compatibility.
 - `$guildID` identifies the @everyone role.
 
 ## Audit log reason

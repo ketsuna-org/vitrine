@@ -25,7 +25,7 @@ The separator is used as written (`, ` keeps its space) and can be empty. Backsl
 ### Join Array into Delimited String
 
 ```bdfd
-$jsonParse[{"skills":["Dart","JavaScript","BDFD"]}]
+$jsonParse[{"skills":["Dart","JavaScript","BibiScript"]}]
 $title[Developer Skills]
 $description[Skills: **$jsonJoinArray[skills;, ]**]
 $color[#9B30FF]

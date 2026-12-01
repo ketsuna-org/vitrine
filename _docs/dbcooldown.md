@@ -5,7 +5,7 @@ translation_key: docs
 category: "Database"
 function_name: dbCooldown
 syntax: $dbCooldown[collection;id;seconds]
-description: Starts a cooldown or says how many seconds are left. Not in BDFD.
+description: Starts a cooldown or says how many seconds are left. Not in BibiScript.
 ---
 
 # $dbCooldown

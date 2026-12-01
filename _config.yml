@@ -44,6 +44,7 @@ ignore_theme_config: true
 plugins:
   - jekyll-postcss
   - jekyll-feed
+  - jekyll-include-cache
   - jekyll-paginate
   - jekyll-seo-tag
   - jekyll-sitemap

@@ -25,7 +25,7 @@ $addCmdReactions[emoji1;(emoji2);(...)]
 | `emoji1` | Required. At least one emoji is needed (`$addCmdReactions` without brackets is refused). |
 | `emoji2;...` | Optional. Any number of additional emojis, separated by `;`. |
 
-An emoji can be a Unicode emoji, a custom emoji in the form `<:name:ID>` / `<a:name:ID>`, a numeric emoji ID, or a BDFD alias such as `:name:` (unknown aliases are an error). An empty argument or plain ASCII text is an error.
+An emoji can be a Unicode emoji, a custom emoji in the form `<:name:ID>` / `<a:name:ID>`, a numeric emoji ID, or a BibiScript alias such as `:name:` (unknown aliases are an error). An empty argument or plain ASCII text is an error.
 
 ## Return value
 

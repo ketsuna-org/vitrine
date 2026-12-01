@@ -4,7 +4,7 @@ title: $startThread
 translation_key: docs
 category: "Moderation"
 function_name: startThread
-syntax: $startThread[name;channelID;messageID;(autoArchiveDuration);(returnID);(reason)]
+syntax: $startThread[name;channelID;messageID;(autoArchiveDuration);(returnID);(reason);(private)]
 description: Creates a discussion thread from the current message or a specified message. Threads allow organized conversations in sub-channels.
 ---
 
@@ -15,7 +15,7 @@ The function `$startThread[]` allows **creating a discussion thread** in a chann
 ## Syntax
 
 ```
-$startThread[name;channelID;messageID;(autoArchiveDuration);(returnID);(reason)]
+$startThread[name;channelID;messageID;(autoArchiveDuration);(returnID);(reason);(private)]
 ```
 
 ## Parameters
@@ -27,6 +27,7 @@ $startThread[name;channelID;messageID;(autoArchiveDuration);(returnID);(reason)]
 | `messageID` | ID of the source message. Can be left empty to create a thread without a source message (required for an announcement channel). |
 | `autoArchiveDuration` | Optional - Duration of inactivity before archiving, in minutes: 60, 1440 (24h), 4320 (3d), 10080 (7d). Default: 60. Empty means 60. Any other value raises `Invalid thread archive duration.` (or `Expected an integer.`). |
 | `returnID` | Optional - `yes` to return the ID of the created thread, `no` otherwise. Default: `no`. Any other value raises an error. |
+| `private` | Optional. `yes` creates a private thread (invite only; needs the Create Private Threads permission and a text channel). A private thread cannot start from a message: leave `messageID` empty. Default: `no`. |
 | `reason` | Optional. Reason recorded in the server's audit log (up to 512 characters). Empty, or absent, uses the reason set with `$auditLogReason`, if any. |
 
 ## Return Value
@@ -40,7 +41,7 @@ $startThread[name;channelID;messageID;(autoArchiveDuration);(returnID);(reason)]
 - The parent channel must be a text channel or an announcement channel. An announcement channel requires a source message.
 - The bot must have `View Channel` and `Create Public Threads` in the parent channel; otherwise the error `Missing permissions for the thread operation.` is raised.
 - The third argument must be present, but may be empty. When it holds a message ID, the thread is created from that message.
-- The thread is always created as a public thread.
+- The thread is public unless `private` is `yes`.
 
 ## Examples
 

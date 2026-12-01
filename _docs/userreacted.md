@@ -25,7 +25,7 @@ $userReacted[channelID;messageID;userID;emoji]
 | `channelID` | **Required.** The ID of the channel containing the message. |
 | `messageID` | **Required.** The ID of the message on which to check the reaction. |
 | `userID` | **Required.** The ID of the user to check (digits only, greater than 0). Otherwise `Invalid user ID.` is raised. |
-| `emoji` | **Required.** The emoji to check: a Unicode emoji, a custom emoji in `<:name:ID>` / `<a:name:ID>` form, a custom emoji ID, or a BDFD alias such as `:name:`. An empty or invalid emoji raises an error. |
+| `emoji` | **Required.** The emoji to check: a Unicode emoji, a custom emoji in `<:name:ID>` / `<a:name:ID>` form, a custom emoji ID, or a BibiScript alias such as `:name:`. An empty or invalid emoji raises an error. |
 
 All four arguments are required; fewer or more is refused ("Invalid argument count").
 

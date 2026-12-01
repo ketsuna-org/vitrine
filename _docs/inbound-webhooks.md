@@ -3,7 +3,7 @@ layout: doc
 title: Inbound webhooks
 category: "Meta"
 api_type: general
-description: Let another service run a workflow of your bot with an HTTP request. Create the webhook, find its URL, keep the secret, read the payload in BDFD and JavaScript, test with curl and fix the common errors.
+description: Let another service run a workflow of your bot with an HTTP request. Create the webhook, find its URL, keep the secret, read the payload in BibiScript and JavaScript, test with curl and fix the common errors.
 permalink: /docs/inbound-webhooks/
 locale: en
 premium: true
@@ -58,9 +58,9 @@ curl -X POST "https://api.bot-creator.fr/gateway/bots/<bot id>/inbound/orders/ne
 
 A success answers `{"ok":true,...}`. The workflow runs after that; read the bot's logs to see its result. The bot must be running to receive the request.
 
-## Read the payload in a BDFD workflow
+## Read the payload in a BibiScript workflow
 
-In a Dart (BDFD or visual) workflow, the request is available as variables and as two functions.
+In a Dart (BibiScript or visual) workflow, the request is available as variables and as two functions.
 
 | What | How |
 |---|---|

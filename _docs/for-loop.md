@@ -9,7 +9,7 @@ description: Repeats a block, either once per listed value ($for[name;v1;v2;...]
 ---
 # $for / $endFor — For Loop
 
-The `$for` token opens a loop that must be closed with `$endFor`. Like `$if`, these are **structural tokens** processed at the BDFD parser level. The engine accepts three forms, chosen by the number and shape of the arguments:
+The `$for` token opens a loop that must be closed with `$endFor`. Like `$if`, these are **structural tokens** processed at the BibiScript parser level. The engine accepts three forms, chosen by the number and shape of the arguments:
 
 | Form | Syntax | Behavior |
 |---|---|---|

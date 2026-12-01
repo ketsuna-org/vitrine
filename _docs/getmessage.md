@@ -5,7 +5,7 @@ translation_key: docs
 category: "Moderation"
 function_name: getMessage
 syntax: $getMessage[channelID;messageID;(property)]
-description: Gets the content, author ID, author username or author avatar URL of a message specified by its channel and message ID.
+description: Gets the content, author, link, type, flags, counts… of a message specified by its channel and message ID.
 ---
 
 # $getMessage
@@ -24,7 +24,7 @@ $getMessage[channelID;messageID;(property)]
 |---|---|
 | `channelID` | The ID of the channel containing the message. |
 | `messageID` | The ID of the message to retrieve. |
-| `property` | Optional. One of `content` (default), `authorID`, `username` (the author's username) or `avatar` (the author's avatar URL). Case-sensitive; any other value raises `Unknown message property.` |
+| `property` | Optional. One of `content` (default), `authorID`, `username` (the author's username) or `avatar` (the author's avatar URL). Case-sensitive for these four. Also `id`, `channelID`, `guildID`, `timestamp`, `editedTimestamp`, `url`, `type`, `pinned`, `tts`, `flags`, `attachmentCount`, `embedCount`, `referenceID`, `mentionEveryone`, `webhookID`, `json` (not case-sensitive, read as in `$messageData`). Any other value raises `Unknown message property.` |
 
 ## Return Value
 

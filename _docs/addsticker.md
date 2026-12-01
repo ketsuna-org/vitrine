@@ -5,12 +5,12 @@ translation_key: docs
 category: "Stickers"
 function_name: addSticker
 syntax: $addSticker[name;url;tags;(description);(returnID);(guildID)]
-description: Adds a custom sticker to the server from an image URL (BDFD argument order). Same function as $createSticker.
+description: Adds a custom sticker to the server from an image URL (BibiScript argument order). Same function as $createSticker.
 ---
 
 # $addSticker
 
-The function `$addSticker` **adds a custom sticker** to a server from an image URL, with the argument order of BDFD. It is the same function as `$createSticker`, which also takes a `reason`.
+The function `$addSticker` **adds a custom sticker** to a server from an image URL, with the argument order of BibiScript. It is the same function as `$createSticker`, which also takes a `reason`.
 
 ## Syntax
 

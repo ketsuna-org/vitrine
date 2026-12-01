@@ -29,7 +29,7 @@ $endAsync
 ## Behavior
 
 - **Text of the block.** What the body writes is never sent. It is only returned by [`$await[name]`](/docs/await/).
-- **Unawaited blocks.** A block nobody awaits is waited for **before the response is sent**: it is never lost and never runs after the interaction has expired. (In BDFD itself the script ends without waiting for it.)
+- **Unawaited blocks.** A block nobody awaits is waited for **before the response is sent**: it is never lost and never runs after the interaction has expired. (In BibiScript itself the script ends without waiting for it.)
 - **Shared state.** Temporary variables, `$setVar` and the services are shared with the rest of the script. The stack of user functions, loops and calls is **private to the block** (copied when it starts): a block started inside a `$for` sees the value of its own iteration.
 - **`$stop`, `$break`, `$continue`** only end the block, not the script.
 - **Errors.** An error in a block only surfaces at `$await[name]` (where `$try` can catch it) or, if nobody awaited the block, when the script ends. A script that fails stops its running blocks at their next step.

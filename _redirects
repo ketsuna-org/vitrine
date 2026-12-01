@@ -3,10 +3,10 @@
 
 /fr/blog	/blog/	301
 /fr/blog/	/blog/	301
-/fr/privacy	/privacy-policy.html	301
-/fr/privacy/	/privacy-policy.html	301
-/fr/cgv	/terms-of-sale.html	301
-/fr/cgv/	/terms-of-sale.html	301
+/fr/privacy	/fr/politique-de-confidentialite/	301
+/fr/privacy/	/fr/politique-de-confidentialite/	301
+/fr/cgv	/fr/conditions-de-vente/	301
+/fr/cgv/	/fr/conditions-de-vente/	301
 /fr/guides/runner-docker-api-only	/guides/runner-docker-api-only/	301
 /fr/guides/runner-docker-api-only/	/guides/runner-docker-api-only/	301
 

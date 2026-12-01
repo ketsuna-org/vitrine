@@ -48,7 +48,7 @@ $addField[🤖 Name;$botName;yes]
 $addField[📝 Language;$scriptLanguage;yes]
 $addField[⚡ Runtime;$nodeVersion;yes]
 $addField[📦 Node;$botNode;yes]
-$footer[BDFD Bot Creator]
+$footer[BibiScript Bot Creator]
 $color[#5865F2]
 ```
 

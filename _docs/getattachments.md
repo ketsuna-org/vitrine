@@ -73,4 +73,4 @@ $endTry
 ## Notes
 
 - Discord attachment URLs can expire; do not rely on them for permanent storage.
-- Indexes start at `0`, unlike most other BDFD list functions.
+- Indexes start at `0`, unlike most other BibiScript list functions.

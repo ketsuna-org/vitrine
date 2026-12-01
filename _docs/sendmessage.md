@@ -23,7 +23,7 @@ The message is sent to the channel selected with `$useChannel` if any, otherwise
 
 ## Slash commands do not require an explicit send
 
-This is a complete BDFD slash response:
+This is a complete BibiScript slash response:
 
 ```bdfd
 Hello $username!

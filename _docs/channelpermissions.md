@@ -5,12 +5,12 @@ translation_key: docs
 category: "Permission"
 function_name: channelPermissions
 syntax: $channelPermissions[channelID;(memberOrRoleID);(separator)]
-description: Lists the effective permissions of a member or a role in one channel, with the channel overwrites applied. Bot Creator function, not in BDFD.
+description: Lists the effective permissions of a member or a role in one channel, with the channel overwrites applied. Bot Creator function, not in BibiScript.
 ---
 
 # $channelPermissions
 
-The function `$channelPermissions` **lists what a member or a role can really do in one channel**. It is not a copy of `$userPerms` (the permissions stored in the roles) or of `$checkChannelPerms` (the @everyone role only): it answers for the channel, as Discord does. This function does not exist in BDFD: it is specific to Bot Creator.
+The function `$channelPermissions` **lists what a member or a role can really do in one channel**. It is not a copy of `$userPerms` (the permissions stored in the roles) or of `$checkChannelPerms` (the @everyone role only): it answers for the channel, as Discord does. This function does not exist in BibiScript: it is specific to Bot Creator.
 
 ## Syntax
 

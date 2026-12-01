@@ -21,7 +21,8 @@ The Bot Creator public API lets your own code manage a bot: read and edit its co
 - Publish a command to Discord (globally or on chosen servers) and take it back off Discord without deleting it in Bot Creator.
 - Create, replace and archive workflows.
 - Read, write and delete variable values.
-- Preview a BDFD script: get the message it would send, with sample values, without sending anything (`POST /v1/bots/{botId}/preview`).
+- Preview a BibiScript script: get the message it would send, with sample values, without sending anything (`POST /v1/bots/{botId}/preview`).
+- List, create, pause, resume and delete the alerts (RSS, YouTube, Twitch, Bluesky) of a Discord server, see [Alerts by server]({{ '/docs/api-alerts/' | relative_url }}).
 - List, download, upload and delete the files your bot stores, and create temporary public links to them, see [Stored files]({{ '/docs/api-files/' | relative_url }}).
 
 Starting and stopping the bot, execution logs, statistics, triggers and webhooks are **not** in the API yet.

@@ -10,7 +10,7 @@ description: Creates a Discord AutoMod rule and returns its ID.
 
 # $createAutoModRule
 
-Creates a Discord AutoMod rule and returns its ID. This function is a Bot Creator extension: it does not exist in the official BDFD wiki. It runs the same Discord logic as the matching block.
+Creates a Discord AutoMod rule and returns its ID. This function is a Bot Creator extension: it does not exist in the official BibiScript wiki. It runs the same Discord logic as the matching block.
 
 ## Syntax
 

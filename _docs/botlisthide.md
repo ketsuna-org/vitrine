@@ -5,12 +5,12 @@ translation_key: docs
 category: "Entity Info"
 function_name: botListHide
 syntax: $botListHide
-description: Compatibility flag for the BDFD bot list. It takes no argument and has no effect in the engine.
+description: Compatibility flag for the BibiScript bot list. It takes no argument and has no effect in the engine.
 ---
 
 # $botListHide
 
-The `$botListHide` function is a **compatibility flag** for the BDFD bot list. In the engine it is accepted and does nothing: it returns an empty string and does not hide or change anything.
+The `$botListHide` function is a **compatibility flag** for the BibiScript bot list. In the engine it is accepted and does nothing: it returns an empty string and does not hide or change anything.
 
 ## Syntax
 
@@ -30,7 +30,7 @@ None (passing one is an error: "Invalid argument count").
 ## Behavior
 
 - The engine has no bot list: calling the function has no visible effect and stores nothing.
-- Like `$botListDescription[]`, it exists so that scripts coming from BDFD are accepted.
+- Like `$botListDescription[]`, it exists so that scripts coming from BibiScript are accepted.
 
 ## Examples
 

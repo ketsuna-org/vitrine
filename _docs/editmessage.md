@@ -1,7 +1,11 @@
 ---
 layout: doc
+title: $editMessage[]
 translation_key: docs
 category: "Embed & Message"
+function_name: editMessage
+syntax: $editMessage[channelId;messageId;newContent;(title;description;color;footer)]
+description: "Edits an existing message sent by the bot, or the message of the button or select menu that was just clicked."
 ---
 
 # $editMessage

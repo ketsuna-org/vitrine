@@ -36,7 +36,7 @@ Exactly two arguments are required. The function returns an empty string.
 ## Behavior
 
 - **25 suggestions at most** (Discord's limit). Further calls are **ignored**, with no error.
-- The script runs in **read-only** mode: variables, HTTP, JSON, text, math, and reading members, users, servers, roles, channels and permissions work; sending a message, moderation and channel changes do not. Written text or a message sent raises `An autocomplete answer cannot send messages.` (`$nomention` from the BDFD wiki is still accepted).
+- The script runs in **read-only** mode: variables, HTTP, JSON, text, math, and reading members, users, servers, roles, channels and permissions work; sending a message, moderation and channel changes do not. Written text or a message sent raises `An autocomplete answer cannot send messages.` (`$nomention` from the BibiScript wiki is still accepted).
 - **Time:** Discord allows 3 seconds and cannot defer an autocomplete, so the script gets **2 seconds**. An error or a timeout answers with an **empty list** (Discord shows no suggestion) and the reason is written to the bot log.
 
 ## Enabling autocomplete on an option
@@ -56,7 +56,7 @@ The callback is stored **with the option** that needs it, not in the command scr
 }
 ```
 
-`autocomplete.enabled = true` replaces the static `choices` of the option. In BDFD the callback is `$onAutoComplete[Name]`, attached to the command; here, use [`$autoCompleteOptionName`](/docs/autocompleteoptionname/) to share one script between options by copying it.
+`autocomplete.enabled = true` replaces the static `choices` of the option. In BibiScript the callback is `$onAutoComplete[Name]`, attached to the command; here, use [`$autoCompleteOptionName`](/docs/autocompleteoptionname/) to share one script between options by copying it.
 
 ## Examples
 

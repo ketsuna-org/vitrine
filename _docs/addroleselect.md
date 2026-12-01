@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addRoleSelect[]
+function_name: addRoleSelect
+syntax: '$addRoleSelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID)]'
 ---
 
 # $addRoleSelect

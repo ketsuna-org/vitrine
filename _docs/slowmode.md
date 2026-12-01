@@ -26,7 +26,7 @@ The function requires exactly 2 arguments.
 | Parameter | Description |
 |---|---|
 | `channelID` | The ID of the target channel. Required; an invalid ID raises "Invalid channel ID.". |
-| `time` | The new delay. Required. A plain number is read as seconds; a BDFD duration (`10s`, `5m`, `1h`, `1m30s`...) is also accepted. `0` disables slowmode. |
+| `time` | The new delay. Required. A plain number is read as seconds; a BibiScript duration (`10s`, `5m`, `1h`, `1m30s`...) is also accepted. `0` disables slowmode. |
 | `reason` | Optional. Reason recorded in the server's audit log (up to 512 characters). Empty, or absent, uses the reason set with `$auditLogReason`, if any. |
 
 ## Return Value

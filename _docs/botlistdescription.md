@@ -5,12 +5,12 @@ translation_key: docs
 category: "Entity Info"
 function_name: botListDescription
 syntax: $botListDescription[text]
-description: Compatibility flag for the BDFD bot list description. It takes exactly one argument and has no effect in the engine.
+description: Compatibility flag for the BibiScript bot list description. It takes exactly one argument and has no effect in the engine.
 ---
 
 # $botListDescription
 
-The `$botListDescription[text]` function is a **compatibility flag** for the description of the bot on the BDFD bot list. In the engine it is accepted and produces no output (it does nothing else).
+The `$botListDescription[text]` function is a **compatibility flag** for the description of the bot on the BibiScript bot list. In the engine it is accepted and produces no output (it does nothing else).
 
 ## Syntax
 

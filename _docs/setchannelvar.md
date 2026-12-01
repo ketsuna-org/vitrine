@@ -7,7 +7,7 @@ function_name: setChannelVar
 syntax: $setChannelVar[name;value] or $setChannelVar[name;value;Channel ID]
 description: Stores a value into a channel-scoped variable. Writes to the current channel's variable, or to a specific channel when a Channel ID is provided.
 ---
-$setChannelVar stores a value persistently in the BDFD database under a channel-scoped variable. The variable value is specific to a Discord channel.
+$setChannelVar stores a value persistently in the BibiScript database under a channel-scoped variable. The variable value is specific to a Discord channel.
 
 When called with two arguments (`name` and `value`), it sets the variable for the current channel (`((channel.id))`). When a Channel ID is provided, the variable is set for the specified channel; an empty Channel ID counts as omitted. If there is no current channel, the error `Missing context for channel variables.` is raised. The function takes 2 or 3 arguments.
 

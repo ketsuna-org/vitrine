@@ -2,6 +2,9 @@
 layout: doc
 translation_key: docs
 category: "Components & Interactions"
+title: $addMentionableSelect[]
+function_name: addMentionableSelect
+syntax: '$addMentionableSelect[customId;(placeholder);(minValues);(maxValues);(disabled);(messageID)]'
 ---
 
 # $addMentionableSelect

@@ -3,6 +3,9 @@ layout: doc
 translation_key: docs
 description: Adds an interactive or link button to the response, in the current action row or a chosen one.
 category: "Components & Interactions"
+title: $addButtonCV2[]
+function_name: addButtonCV2
+syntax: '$addButtonCV2[customIdOrURL;label;(style);(disabled);(emoji);(rowId)]'
 ---
 
 # $addButtonCV2
@@ -19,9 +22,9 @@ $addButtonCV2[customIdOrURL;label;(style);(disabled);(emoji);(rowId)]
 
 | Parameter | Description | Required |
 |-----------|-------------|:-----------:|
-| `customIdOrURL` | Custom ID that identifies the button when it is clicked (1 to 100 characters), or the URL of a link button (HTTP or HTTPS). | Yes |
+| `customIdOrURL` | Custom ID that identifies the button when it is clicked (1 to 100 characters), the URL of a link button (HTTP or HTTPS), or the SKU ID of a `premium` button. | Yes |
 | `label` | Text of the button, 80 characters at most. It may be empty only when an `emoji` is given, otherwise the error `A button needs a label or emoji.` is raised. | Yes |
-| `style` | `primary`, `secondary`, `success`, `danger` or `link`, in lowercase. Default: `primary` (also when the argument is empty). Any other value raises `Invalid button style.` | No |
+| `style` | `primary`, `secondary`, `success`, `danger`, `link` or `premium`, in lowercase. Default: `primary` (also when the argument is empty). Any other value raises `Invalid button style.` | No |
 | `disabled` | `yes`/`true` to disable the button, `no`/`false` (default, also when empty) to keep it enabled. Any other value raises `Expected yes or no`. | No |
 | `emoji` | Emoji shown on the button: a Unicode emoji, a custom emoji written `<:name:id>` / `<a:name:id>`, or an alias such as `:smile:` (an unknown alias raises `Unknown emoji alias :name:.`). | No |
 | `rowId` | ID of a row created with `$addActionRow[id]`. If that row exists and holds fewer than 5 buttons, the button is added to it; otherwise the default placement is used. | No |
@@ -31,6 +34,15 @@ $addButtonCV2[customIdOrURL;label;(style);(disabled);(emoji);(rowId)]
 Without `rowId`, the button is added to the last row of the message when that row only contains buttons and holds fewer than 5 of them. Otherwise a new row is started (a classic message can hold at most 5 rows; a Components V2 message is bounded by 40 components instead). Use `$addActionRow` to start a row yourself.
 
 Custom IDs must be unique in the message (`Component custom IDs must be unique.`). For a `link` button the first argument must be an HTTP(S) URL (`Link buttons need a HTTP(S) URL.`) and no custom ID is sent.
+
+## Premium button
+
+A `premium` button sells a SKU of your application: put the SKU ID as the first argument and leave the label empty, Discord shows the name and the price itself (`Premium buttons need a SKU ID.` otherwise). No custom ID is sent and no interaction is received when it is clicked.
+
+```bdfd
+Unlock the extra commands
+$addButtonCV2[1180218955160375339;;premium]
+```
 
 ## Examples
 

@@ -38,7 +38,7 @@ This function does not return a value (empty string).
 - If `!all` is among the emojis, the whole message is cleared in one go and the other emojis are not processed separately.
 - Both IDs must be positive numeric IDs (`Invalid Discord ID.` otherwise). `!all` must be written exactly like that.
 - The bot needs `Manage Messages` in the channel (error `Missing channel permissions for reactions.` otherwise); the message must exist and be in a message channel.
-- An alias such as `:thumbsup:` is accepted only if the engine knows it (`Unknown BDFD emoji alias.`); a text without any non-ASCII character that is not an ID or custom emoji raises `Invalid Unicode emoji.`
+- An alias such as `:thumbsup:` is accepted only if the engine knows it (`Unknown BibiScript emoji alias.`); a text without any non-ASCII character that is not an ID or custom emoji raises `Invalid Unicode emoji.`
 - Useful for resetting a reaction system (poll, giveaway, etc.).
 
 ## Examples
