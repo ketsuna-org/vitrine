@@ -1,0 +1,15 @@
+{% comment %}
+  One AdSense unit of a documentation page. Usage: {% include doc_ad.html place="article_end" label=... %}
+  Places: article_end, in_article, rail. Renders nothing unless site.adsense.enabled and a slot is set
+  (the place's own slot, else slots.default). It stays hidden until assets/js/doc-ads.js shows it.
+  Class names, written in full so the CSS build keeps them: doc-ad--article_end doc-ad--in_article doc-ad--rail
+{% endcomment %}
+{% if site.adsense.enabled %}
+{% assign ad_slot = site.adsense.slots[include.place] | default: site.adsense.slots.default | default: '' | strip %}
+{% if ad_slot != '' %}
+<aside class="doc-ad doc-ad--{{ include.place }}" data-doc-ad="{{ include.place }}" aria-label="{{ include.label }}" hidden>
+  <p class="doc-ad-label">{{ include.label }}</p>
+  <ins class="adsbygoogle" data-ad-client="{{ site.adsense.client | strip | escape }}" data-ad-slot="{{ ad_slot | escape }}" data-full-width-responsive="false"></ins>
+</aside>
+{% endif %}
+{% endif %}

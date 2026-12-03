@@ -1,8 +1,25 @@
-{% comment %}Google Analytics 4 under consent. Loads nothing (no script, no cookie) until the visitor accepts; the choice is kept in localStorage. Empty google_analytics_id in _config.yml = no banner, no script.{% endcomment %}
-{% if site.google_analytics_id and site.google_analytics_id != '' %}
+{% comment %}
+  Consent for Google Analytics 4 and, when site.adsense.enabled, for the documentation ads.
+
+  Without ads: the site's own banner asks before Google Analytics. Nothing is loaded (no script, no cookie)
+  until the visitor accepts; the choice is kept in localStorage.
+
+  With ads: Google's certified consent platform (Funding Choices, IAB TCF) is loaded on every page and is
+  the only question asked where it applies (EEA, UK, Switzerland). Google Analytics follows its
+  "analytics storage" answer. Where Google asks nothing (other countries, or consent mode not configured in
+  AdSense), or when its script is blocked, the site's own banner is used as before.
+  window.bcAdsConsent(cb) calls cb once the ad choice is known; assets/js/doc-ads.js waits for it.
+
+  Empty google_analytics_id and ads disabled = no banner, no script.
+{% endcomment %}
+{% assign ga_id = site.google_analytics_id | default: '' | strip %}
+{% assign cmp_pub = '' %}
+{% if site.adsense.enabled and site.adsense.client %}{% assign cmp_pub = site.adsense.client | strip | remove_first: 'ca-' %}{% endif %}
+{% if ga_id != '' or cmp_pub != '' %}
 <script>
 (function () {
-  var ID = {{ site.google_analytics_id | strip | jsonify }};
+  var ID = {{ ga_id | jsonify }};
+  var CMP = {{ cmp_pub | jsonify }};
   var KEY = 'bc_analytics_consent';
   var fr = (document.documentElement.lang || '').toLowerCase().indexOf('fr') === 0;
   var T = fr
@@ -13,6 +30,7 @@
   var loaded = false;
   function gt() { window.dataLayer.push(arguments); }
   function apply(granted) {
+    if (!ID) return;
     if (!loaded) {
       if (!granted) return;
       loaded = true;
@@ -30,7 +48,10 @@
     }
     gt('consent', 'update', { analytics_storage: granted ? 'granted' : 'denied' });
   }
+  var shown = false;
   function banner() {
+    if (shown) return;
+    shown = true;
     var b = document.createElement('div');
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Analytics consent');
@@ -45,7 +66,7 @@
       var x = document.createElement('button');
       x.type = 'button'; x.textContent = label;
       x.style.cssText = 'cursor:pointer;border-radius:8px;padding:8px 14px;font:inherit;border:1px solid #938f99;' + (primary ? 'background:#a8c7fa;color:#062e6f;border-color:#a8c7fa' : 'background:transparent;color:#e6e1e5');
-      x.onclick = function () { set(granted ? 'granted' : 'denied'); apply(granted); b.remove(); };
+      x.onclick = function () { set(granted ? 'granted' : 'denied'); apply(granted); b.remove(); shown = false; };
       return x;
     }
     var row = document.createElement('span');
@@ -55,11 +76,57 @@
     b.appendChild(p); b.appendChild(row);
     document.body.appendChild(b);
   }
-  var c = get();
-  if (c === 'granted') apply(true);
-  else if (c !== 'denied') {
-    if (document.body) banner(); else document.addEventListener('DOMContentLoaded', banner);
+  /* The site's own question, for Google Analytics only. */
+  function own() {
+    if (!ID) return;
+    var c = get();
+    if (c === 'granted') apply(true);
+    else if (c !== 'denied') {
+      if (document.body) banner(); else document.addEventListener('DOMContentLoaded', banner);
+    }
   }
+  if (!CMP) { own(); return; }
+
+  /* Google's consent platform. Status values: 1 granted, 2 denied, 3 not applicable, 4 not configured, 0 unknown. */
+  var fc = window.googlefc = window.googlefc || {};
+  fc.callbackQueue = fc.callbackQueue || [];
+  fc.callbackQueue.push({ CONSENT_MODE_DATA_READY: function () {
+    var a = 0;
+    try { a = (fc.getGoogleConsentModeValues() || {}).analyticsStoragePurposeConsentStatus; } catch (e) {}
+    if (a === 1) apply(true);
+    else if (a === 2) apply(false);
+    else own();
+  } });
+  var adsReady = false, waiting = [];
+  function ready() {
+    if (adsReady) return;
+    adsReady = true;
+    waiting.splice(0).forEach(function (f) { f(); });
+  }
+  window.bcAdsConsent = function (cb) { if (adsReady) cb(); else waiting.push(cb); };
+  fc.callbackQueue.push({ CONSENT_API_READY: function () {
+    if (typeof window.__tcfapi !== 'function') { ready(); return; }
+    window.__tcfapi('addEventListener', 2, function (tc, ok) {
+      if (!ok || !tc) return;
+      if (tc.gdprApplies === false || tc.eventStatus === 'tcloaded' || tc.eventStatus === 'useractioncomplete') ready();
+    });
+  } });
+  /* Footer link "Privacy and cookie settings": shows Google's message again. */
+  document.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-cookie-settings]') : null;
+    if (!el) return;
+    e.preventDefault();
+    try { localStorage.removeItem(KEY); } catch (err) {}
+    fc.callbackQueue.push(function () {
+      if (typeof window.__tcfapi === 'function' && fc.showRevocationMessage) fc.showRevocationMessage();
+      else own();
+    });
+  });
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://fundingchoicesmessages.google.com/i/' + encodeURIComponent(CMP) + '?ers=1';
+  s.onerror = own; /* blocked: no ads, and the site's own question is kept for analytics */
+  document.head.appendChild(s);
 })();
 </script>
 {% endif %}

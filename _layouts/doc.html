@@ -130,6 +130,8 @@ layout: with-sidebar
     </section>
     {% endif %}
 
+    {% include doc_ad.html place="article_end" label=t.docs_ui.ad_label %}
+
     {% if page.function_name %}
     {% assign uc_key = 'commands' %}{% if page.category_key == 'Moderation' or page.category == 'Moderation' %}{% assign uc_key = 'moderation' %}{% endif %}
     {% assign uc_item = site.data.use_cases.items[uc_key] %}
@@ -153,6 +155,7 @@ layout: with-sidebar
         <p class="m-0 mb-2 text-sm text-on-surface-variant">{{ t.guides.sidebar_help_body }}</p>
         <a href="https://discord.gg/K37nuphaDP" class="text-sm font-medium text-primary" target="_blank" rel="noopener noreferrer">{{ t.guides.sidebar_help_cta }}</a>
       </div>
+      {% include doc_ad.html place="rail" label=t.docs_ui.ad_label %}
     </div>
   </aside>
 </div>
@@ -181,3 +184,8 @@ layout: with-sidebar
   });
 </script>
 <script src="{{ '/assets/js/bdfd-preview.js' | relative_url }}" defer></script>
+{% if site.adsense.enabled %}
+{% comment %} In-article unit: cloned by doc-ads.js into long pages when the right rail is not shown. {% endcomment %}
+<template id="doc-ad-inline">{% include doc_ad.html place="in_article" label=t.docs_ui.ad_label %}</template>
+<script src="{{ '/assets/js/doc-ads.js' | relative_url }}" defer></script>
+{% endif %}

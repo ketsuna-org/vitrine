@@ -38,6 +38,21 @@ cloudflare_web_analytics_token: ""
 # Leave empty to show no banner and load no script.
 google_analytics_id: "G-J5BZWMKC9P"
 
+# Google AdSense on the documentation pages only (layout: doc). Nothing is loaded while `enabled` is false.
+# Before enabling: publish a "European regulations" message for bot-creator.fr in AdSense > Privacy & messaging
+# (Google's certified CMP, with "Do not consent" on the first screen and consent mode turned on). That message
+# then replaces the site's own analytics banner in the EEA, the UK and Switzerland.
+# `client` is public (it is in ads.txt). `slots.default` is one responsive display unit used for every
+# placement; fill a placement key only to get separate figures for it in the AdSense reports.
+adsense:
+  enabled: true
+  client: "ca-pub-9146609240142753"
+  slots:
+    default: "3756323195" # same responsive unit as the web Studio
+    article_end: ""
+    in_article: ""
+    rail: ""
+
 # Build settings
 ignore_theme_config: true
 # theme: minima
