@@ -51,7 +51,10 @@ layout: with-sidebar
         {% if page.premium %}{% include premium_badge.html %}{% endif %}
         {% if page.function_name and page.function_name != display_title %}<span class="font-mono text-sm text-on-surface-variant">{{ page.function_name }}</span>{% endif %}
       </div>
-      <h1 class="m-0 break-words font-mono text-[1.75rem] font-medium leading-tight tracking-tight sm:text-4xl">{{ display_title }}</h1>
+      <div class="flex items-start justify-between gap-4">
+        <h1 class="m-0 min-w-0 break-words font-mono text-[1.75rem] font-medium leading-tight tracking-tight sm:text-4xl">{{ display_title }}</h1>
+        {% unless page.locale == 'fr' %}{% include ai_tools_dropdown.html %}{% endunless %}
+      </div>
       {% if lead_html != '' %}
       <div class="doc-lead max-w-[46rem] text-base leading-relaxed text-on-surface-variant sm:text-lg">{{ lead_html }}</div>
       {% elsif page.description %}
@@ -60,7 +63,6 @@ layout: with-sidebar
       {% if page.premium %}
       <p class="premium-note m-0 max-w-[46rem] text-[15px] leading-relaxed">{% include premium_badge.html %}<span><strong>{{ t.docs_ui.premium_note | default: 'Reserved for Premium accounts.' }}</strong> <a class="text-primary underline underline-offset-2" href="{{ t.paths.pricing | default: '/pricing/' | relative_url }}">{{ t.docs_ui.premium_plans | default: 'See plans' }}</a></span></p>
       {% endif %}
-      {% unless page.locale == 'fr' %}{% include ai_tools_dropdown.html %}{% endunless %}
     </header>
 
     {% comment %} Many pages already carry a Syntax section in their body: do not render it twice. {% endcomment %}
