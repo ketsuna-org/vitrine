@@ -34,6 +34,7 @@
         <a class="flex h-10 items-center text-sm text-on-surface hover:text-primary" href="{{ t.paths.terms | relative_url }}">{{ t.shell.footer_terms }}</a>
         <a class="flex h-10 items-center text-sm text-on-surface hover:text-primary" href="{{ t.paths.privacy | relative_url }}">{{ t.nav.privacy }}</a>
         <a class="flex h-10 items-center text-sm text-on-surface hover:text-primary" href="{{ t.paths.legal | relative_url }}">{{ t.shell.footer_legal_notice }}</a>
+        {% if site.adsense.enabled %}<button type="button" data-cookie-settings class="flex h-10 items-center text-left text-sm text-on-surface hover:text-primary">{{ t.shell.footer_cookie_settings }}</button>{% endif %}
         <a class="flex h-10 items-center text-sm text-on-surface hover:text-primary" href="{{ t.paths.plugin_terms | relative_url }}">{{ t.shell.footer_plugin_terms }}</a>
         <a class="flex h-10 items-center text-sm text-on-surface hover:text-primary" href="{{ t.paths.plugin_support | relative_url }}">{{ t.shell.footer_plugin_support }}</a>
         <a class="flex h-10 items-center text-sm text-on-surface hover:text-primary" href="mailto:contact@bot-creator.fr">{{ t.shell.footer_contact }}</a>
