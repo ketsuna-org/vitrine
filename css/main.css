@@ -360,8 +360,10 @@ html.cs .cs-host > *::-webkit-scrollbar {
     overflow-y: auto;
     overscroll-behavior: contain;
     padding-right: 4px;
-    scrollbar-width: thin;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
   }
+  .docs-toc-rail::-webkit-scrollbar, .docs-toc-list::-webkit-scrollbar { display: none; width: 0; height: 0; }
   .docs-toc-list, .toc-content > ul { display: flex; flex-direction: column; border-left: 1px solid var(--outline-variant); list-style: none; margin: 0; padding: 0; }
   .docs-toc-list a, .toc-content a {
     display: block;
@@ -401,7 +403,7 @@ html.cs .cs-host > *::-webkit-scrollbar {
   /* With an ad in the rail, the ad stays whole and the "On this page" list scrolls above it. */
   .docs-toc-rail.docs-toc-rail--ad { display: flex; flex-direction: column; overflow: hidden; }
   .docs-toc-rail.docs-toc-rail--ad > * { flex: none; }
-  .docs-toc-rail.docs-toc-rail--ad > .docs-toc-list { flex: 1 1 auto; min-height: 2.5rem; overflow-y: auto; scrollbar-width: thin; }
+  .docs-toc-rail.docs-toc-rail--ad > .docs-toc-list { flex: 1 1 auto; min-height: 2.5rem; overflow-y: auto; scrollbar-width: none; }
   @media (max-height: 1099px) { .docs-toc-rail--ad > .docs-help-card { display: none; } }
 
   /* Sidebar items */

@@ -6,16 +6,16 @@
   JS is self-contained (no dependency on site.js initSite).
 {% endcomment %}
 
-<div class="doc-tools flex flex-wrap items-center gap-2 ml-auto">
+<div class="doc-tools flex shrink-0 items-center gap-2">
   {%- comment %} Standalone Copy page button {% endcomment %}
   <button type="button"
           data-copy-page-standalone
           data-url="{{ '/api/docs/' | append: markdown_slug | relative_url }}"
-          aria-label="Copy page as Markdown"
-          title="Copy page as Markdown"
+          aria-label="{{ t.docs_ui.copy_page | default: 'Copy page' }}"
+          title="{{ t.docs_ui.copy_page_hint | default: 'Copy page as Markdown for LLMs' }}"
           class="flex items-center gap-1.5 rounded-lg border border-outline-variant bg-surface-container px-3 py-1.5 text-xs font-bold text-on-surface-variant hover:text-primary hover:border-primary/30 transition-all">
     <svg class="pxicon text-base" data-copy-icon aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#content_copy"></use></svg>
-    <span data-copy-label>Copy</span>
+    <span data-copy-label>{{ t.docs_ui.copy | default: 'Copy' }}</span>
   </button>
 
   {%- comment %} AI Tools dropdown {% endcomment %}
@@ -24,46 +24,92 @@
             data-ai-tools-trigger
             aria-haspopup="true"
             aria-expanded="false"
-            aria-label="AI tools"
+            aria-label="{{ t.docs_ui.ai_tools | default: 'AI tools' }}"
             class="flex items-center gap-1.5 rounded-lg border border-outline-variant bg-surface-container px-3 py-1.5 text-xs font-bold text-on-surface-variant hover:text-primary hover:border-primary/30 transition-all">
       <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#smart_toy"></use></svg>
-      <span>AI</span>
+      <span>{{ t.docs_ui.ai | default: 'AI' }}</span>
       <svg class="pxicon text-sm transition-transform duration-200" data-ai-tools-caret aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#expand_more"></use></svg>
     </button>
 
     <div data-ai-tools-menu role="group" aria-label="AI tools actions"
          class="absolute right-0 top-full mt-2 w-72 max-w-[calc(100vw-2rem)] rounded-xl bg-surface-container-lowest border border-outline-variant p-1.5 z-[60] opacity-0 invisible translate-y-1 pointer-events-none transition-all duration-200">
 
-      {% comment %} Copy page as Markdown {% endcomment %}
-      <button type="button"
-              data-action="copy-page"
-              data-url="{{ '/api/docs/' | append: markdown_slug | relative_url }}"
-              class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
+      {% assign md_url = "/api/docs/" | append: markdown_slug | relative_url %}
+      {% assign md_abs = site.url | append: md_url %}
+      {% capture ai_prompt %}Read {{ md_abs }} so I can ask questions about it.{% endcapture %}
+      {% assign ai_q = ai_prompt | url_encode %}
+      <button type="button" data-action="copy-page"
+              data-url="{{ md_url }}"
+         class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
         <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-outline-variant text-primary">
           <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#content_copy"></use></svg>
         </span>
         <span class="flex flex-col flex-1 min-w-0">
-          <span class="text-sm font-semibold text-on-surface">Copy page</span>
-          <span class="text-xs text-on-surface-variant">Copy page as Markdown for LLMs</span>
+          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">{{ t.docs_ui.copy_page | default: 'Copy page' }}</span>
+          <span class="text-xs text-on-surface-variant">{{ t.docs_ui.copy_page_hint | default: 'Copy page as Markdown for LLMs' }}</span>
         </span>
         <svg class="pxicon text-base text-primary opacity-0 transition-opacity" data-check aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#check"></use></svg>
       </button>
-
-      {%- comment %} llms-full.txt link {% endcomment %}
-      <a href="{{ '/llms-full.txt' | relative_url }}"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="group flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors">
+      <a href="{{ md_url }}" target="_blank" rel="noopener noreferrer" 
+         class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
         <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-outline-variant text-primary">
-          <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#description"></use></svg>
+          <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#article"></use></svg>
         </span>
         <span class="flex flex-col flex-1 min-w-0">
-          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">
-            llms-full.txt
-            <svg class="pxicon text-xs text-on-surface-variant" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#open_in_new"></use></svg>
-          </span>
-          <span class="text-xs text-on-surface-variant">View all docs as Markdown for LLMs</span>
+          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">{{ t.docs_ui.view_markdown | default: 'View as Markdown' }}
+        <svg class="pxicon text-xs text-on-surface-variant" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#open_in_new"></use></svg></span>
+          <span class="text-xs text-on-surface-variant">{{ t.docs_ui.view_markdown_hint | default: 'View this page as plain text' }}</span>
         </span>
+        
+      </a>
+      <a href="https://chatgpt.com/?hints=search&q={{ ai_q }}" target="_blank" rel="noopener noreferrer" 
+         class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-outline-variant text-primary">
+          <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#smart_toy"></use></svg>
+        </span>
+        <span class="flex flex-col flex-1 min-w-0">
+          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">{{ t.docs_ui.open_chatgpt | default: 'Open in ChatGPT' }}
+        <svg class="pxicon text-xs text-on-surface-variant" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#open_in_new"></use></svg></span>
+          <span class="text-xs text-on-surface-variant">{{ t.docs_ui.ask_hint | default: 'Ask questions about this page' }}</span>
+        </span>
+        
+      </a>
+      <a href="https://claude.ai/new?q={{ ai_q }}" target="_blank" rel="noopener noreferrer" 
+         class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-outline-variant text-primary">
+          <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#smart_toy"></use></svg>
+        </span>
+        <span class="flex flex-col flex-1 min-w-0">
+          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">{{ t.docs_ui.open_claude | default: 'Open in Claude' }}
+        <svg class="pxicon text-xs text-on-surface-variant" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#open_in_new"></use></svg></span>
+          <span class="text-xs text-on-surface-variant">{{ t.docs_ui.ask_hint | default: 'Ask questions about this page' }}</span>
+        </span>
+        
+      </a>
+      <a href="https://www.perplexity.ai/search?q={{ ai_q }}" target="_blank" rel="noopener noreferrer" 
+         class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-outline-variant text-primary">
+          <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#smart_toy"></use></svg>
+        </span>
+        <span class="flex flex-col flex-1 min-w-0">
+          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">{{ t.docs_ui.open_perplexity | default: 'Open in Perplexity' }}
+        <svg class="pxicon text-xs text-on-surface-variant" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#open_in_new"></use></svg></span>
+          <span class="text-xs text-on-surface-variant">{{ t.docs_ui.ask_hint | default: 'Ask questions about this page' }}</span>
+        </span>
+        
+      </a>
+      <div class="my-1 border-t border-outline-variant" role="separator"></div>
+      <a href="{{ '/llms-full.txt' | relative_url }}" target="_blank" rel="noopener noreferrer" 
+         class="group relative flex w-full items-center gap-3 rounded-lg px-2 py-2 text-left hover:bg-surface-container transition-colors cursor-pointer">
+        <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-outline-variant text-primary">
+          <svg class="pxicon text-base" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#library_books"></use></svg>
+        </span>
+        <span class="flex flex-col flex-1 min-w-0">
+          <span class="text-sm font-semibold text-on-surface flex items-center gap-1">{{ t.docs_ui.llms_full | default: 'llms-full.txt' }}
+        <svg class="pxicon text-xs text-on-surface-variant" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none"><use href="{{ '/assets/icons/pixelarticons.svg' | relative_url }}#open_in_new"></use></svg></span>
+          <span class="text-xs text-on-surface-variant">{{ t.docs_ui.llms_full_hint | default: 'View all docs as Markdown for LLMs' }}</span>
+        </span>
+        
       </a>
     </div>
   </div>
@@ -134,11 +180,11 @@
       status.setAttribute('data-copy-status', '');
       status.setAttribute('role', 'status');
       status.setAttribute('aria-live', 'polite');
-      status.className = 'copy-feedback text-xs text-on-surface-variant';
+      status.className = 'sr-only';
       container.appendChild(status);
     }
     status.textContent = message;
-    status.classList.toggle('text-error', !!failed);
+    
   }
 
   function flashCopyFeedback(btn, opts) {
@@ -146,8 +192,8 @@
     var label = btn.querySelector("[data-copy-label]");
     var icon = btn.querySelector("[data-copy-icon]");
     var check = btn.querySelector("[data-check]");
-    var successLabel = opts.successLabel || "Copied!";
-    var defaultLabel = opts.defaultLabel || "Copy";
+    var successLabel = opts.successLabel || {{ t.docs_ui.copied | default: "Copied!" | jsonify }};
+    var defaultLabel = opts.defaultLabel || {{ t.docs_ui.copy | default: "Copy" | jsonify }};
     reportCopy(btn, successLabel, false);
     if (label) label.textContent = successLabel;
     if (icon) { icon.querySelector("use").setAttribute("href", "{{ "/assets/icons/pixelarticons.svg" | relative_url }}#check"); icon.style.color = "#A78BFA"; }
